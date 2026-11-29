@@ -4986,5 +4986,76 @@
   "trade_id": 28742026,
   "verified_ms": 1795887556060,
   "verified_utc": "2026-11-28T17:39:16.060Z"
+ },
+ {
+  "abs_pred_error_pct": 6.07625954357216,
+  "actual_class3": "DOWN",
+  "actual_direction": "DOWN",
+  "actual_return_pct": -4.226437148018281,
+  "argmax_class3_correct": false,
+  "brier": 0.2809771973083478,
+  "brier3": 0.6908848164660985,
+  "correct": false,
+  "dir_gross_pct": -4.226437148018281,
+  "dir_net_pct": -4.454349665925051,
+  "exchange": "binance",
+  "experiment": "G2_1440min",
+  "expiry_ms": 1795915580908,
+  "expiry_utc": "2026-11-29T01:26:20.908Z",
+  "forecast_id": "G1440-000002",
+  "in_pi50": false,
+  "in_pi80": true,
+  "long_gross_pct": -4.226437148018281,
+  "long_net_pct": -4.454349665925051,
+  "long_taken": true,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 4.412947604914996,
+  "p1": 721.06,
+  "p1_trade_ms": 1795915573636,
+  "p1_trade_utc": "2026-11-29T01:26:13.636Z",
+  "path_max_pct": 1.277760068005529,
+  "path_method": "1m candles inside window + aggTrades for partial edge minutes",
+  "path_min_pct": -5.6250664116459514,
+  "pred_error_abs": 43.81347706488134,
+  "pred_error_pct": 6.07625954357216,
+  "short_is_theoretical": false,
+  "status": "VERIFIED",
+  "symbol": "ZECUSDT",
+  "timing_gap_ms": 7272,
+  "touch_results": {
+   "+10%": {
+    "brier": 0.03827262229219487,
+    "hit": false,
+    "p": 0.1956338986274998
+   },
+   "+2%": {
+    "brier": 0.672240149798229,
+    "hit": false,
+    "p": 0.819902524571201
+   },
+   "+5%": {
+    "brier": 0.21347839512485342,
+    "hit": false,
+    "p": 0.4620372226616092
+   },
+   "-10%": {
+    "brier": 0.017052440889761638,
+    "hit": false,
+    "p": 0.1305849948874741
+   },
+   "-2%": {
+    "brier": 0.03715550567271735,
+    "hit": true,
+    "p": 0.8072423654619165
+   },
+   "-5%": {
+    "brier": 0.37651668645956243,
+    "hit": true,
+    "p": 0.38639044461517513
+   }
+  },
+  "trade_id": 262338692,
+  "verified_ms": 1795923103386,
+  "verified_utc": "2026-11-29T03:31:43.386Z"
  }
 ]
