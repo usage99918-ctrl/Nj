@@ -1,73 +1,73 @@
 {
- "generated_utc": "2026-12-01T01:54:25.499Z",
+ "generated_utc": "2026-12-01T18:44:23.956Z",
  "forward": {
   "A": {
    "experiment": "A_10min",
-   "forecasts": 27,
-   "gaps": 818,
+   "forecasts": 28,
+   "gaps": 918,
    "gap_reasons": {
-    "no forecast in slot window": 802,
+    "no forecast in slot window": 902,
     "slot start missed by > 5 min": 16
    },
    "status_counts": {
-    "VERIFIED": 26,
+    "VERIFIED": 27,
     "PENDING": 1
    },
-   "scored": 26,
+   "scored": 27,
    "first_forecast_utc": "2026-11-25T05:13:02.956Z",
-   "last_forecast_utc": "2026-12-01T01:54:18.964Z",
+   "last_forecast_utc": "2026-12-01T18:44:16.956Z",
    "model_versions": [
     "A_10min-v1-lgbm_reg_huber"
    ],
    "accuracy": {
     "k": 19,
-    "n": 26,
-    "rate": 0.7307692307692307,
+    "n": 27,
+    "rate": 0.7037037037037037,
     "ci95": [
-     0.5391659658023868,
-     0.8629572447493261
+     0.515189666191624,
+     0.8414714668235244
     ],
-    "p_vs_50": 0.014479637145996094
+    "p_vs_50": 0.026119492948055267
    },
    "flat_outcomes": 0,
    "approximate_outcomes": 0,
-   "balanced_accuracy": 0.6666666666666667,
-   "frac_pred_up": 0.2692307692307692,
-   "mean_abs_pred_error_pct": 0.6013954594947417,
-   "mean_no_change_error_pct": 0.6221962255818716,
-   "error_ratio_vs_no_change": 0.9665688005939329,
+   "balanced_accuracy": 0.6388888888888888,
+   "frac_pred_up": 0.25925925925925924,
+   "mean_abs_pred_error_pct": 0.6023202482366007,
+   "mean_no_change_error_pct": 0.6217225776662689,
+   "error_ratio_vs_no_change": 0.9687926253177135,
    "coverage_pi50": {
     "k": 11,
-    "n": 26,
-    "rate": 0.4230769230769231,
+    "n": 27,
+    "rate": 0.4074074074074074,
     "ci95": [
-     0.255441899027294,
-     0.6105170307888017
+     0.24514513372857344,
+     0.5927361694463591
     ],
-    "p_vs_50": 0.8365302085876465
+    "p_vs_50": 0.8761057183146477
    },
    "coverage_pi80": {
     "k": 18,
-    "n": 26,
-    "rate": 0.6923076923076923,
+    "n": 27,
+    "rate": 0.6666666666666666,
     "ci95": [
-     0.5001138848576876,
-     0.8349887906020732
+     0.47824419872105484,
+     0.8135694555640665
     ],
-    "p_vs_50": 0.03775934875011444
+    "p_vs_50": 0.06103906035423279
    },
-   "brier": 0.242925213741647,
-   "brier_skill_vs_0.5": 0.02829914503341202,
+   "brier": 0.24374871472226592,
+   "brier_skill_vs_0.5": 0.025005141110936324,
    "reliability": [
     {
      "lo": 0.4,
      "hi": 0.6000000000000001,
-     "n": 26,
-     "mean_p": 0.49271743521787553,
-     "freq": 0.3076923076923077
+     "n": 27,
+     "mean_p": 0.49243395105829585,
+     "freq": 0.3333333333333333
     }
    ],
-   "mean_p_direction": 0.5141771502956384,
+   "mean_p_direction": 0.514205279436199,
    "max_win_streak": 6,
    "max_loss_streak": 2,
    "paper_long_only": {
@@ -78,75 +78,75 @@
     "note": "Spot long-only: positions only when the frozen forecast was UP with expected move > costs."
    },
    "hypothetical_direction_bets": {
-    "gross_total_pct": 14.258430643038489,
-    "net_total_pct": 5.734245359203136,
-    "mean_net_bps": 22.054789843088987,
+    "gross_total_pct": 13.645286362524978,
+    "net_total_pct": 4.784066530814657,
+    "mean_net_bps": 17.718764928943173,
     "max_drawdown_net_pct": 1.1291964245810082,
-    "short_count": 19,
+    "short_count": 20,
     "note": "Trades every forecast in its predicted direction. Shorts are theoretical (margin/borrow) and NOT executable on spot."
    },
    "gross_direction_return": {
-    "mean_bps": 54.84011785784034,
-    "t_stat": 5.043891982309908,
-    "p_gt_0": 2.2807843724770294e-07
+    "mean_bps": 50.53809763898139,
+    "t_stat": 4.884158558100407,
+    "p_gt_0": 5.193573309192345e-07
    },
    "benchmarks_accuracy": {
     "random_direction(seeded)": {
-     "k": 12,
-     "n": 26,
-     "rate": 0.46153846153846156,
+     "k": 13,
+     "n": 27,
+     "rate": 0.48148148148148145,
      "ci95": [
-      0.28755582695234905,
-      0.6454236379556988
+      0.3074295064970908,
+      0.6601467541378958
      ],
-     "p_vs_50": 0.7214014530181885
+     "p_vs_50": 0.6494459807872772
     },
     "always_up": {
-     "k": 8,
-     "n": 26,
-     "rate": 0.3076923076923077,
+     "k": 9,
+     "n": 27,
+     "rate": 0.3333333333333333,
      "ci95": [
-      0.16501120939792674,
-      0.49988611514231246
+      0.1864305444359335,
+      0.5217558012789452
      ],
-     "p_vs_50": 0.9855203628540039
+     "p_vs_50": 0.9738805070519447
     },
     "always_down": {
      "k": 18,
-     "n": 26,
-     "rate": 0.6923076923076923,
+     "n": 27,
+     "rate": 0.6666666666666666,
      "ci95": [
-      0.5001138848576876,
-      0.8349887906020732
+      0.47824419872105484,
+      0.8135694555640665
      ],
-     "p_vs_50": 0.03775934875011444
+     "p_vs_50": 0.06103906035423279
     },
     "simple_momentum": {
-     "k": 8,
-     "n": 25,
-     "rate": 0.32,
+     "k": 9,
+     "n": 26,
+     "rate": 0.34615384615384615,
      "ci95": [
-      0.17204987516891143,
-      0.5159008626542329
+      0.19412014972852126,
+      0.5377977099036699
      ],
-     "p_vs_50": 0.9783573746681213
+     "p_vs_50": 0.9622406512498856
     },
     "simple_mean_reversion": {
      "k": 17,
-     "n": 25,
-     "rate": 0.68,
+     "n": 26,
+     "rate": 0.6538461538461539,
      "ci95": [
-      0.48409913734576715,
-      0.8279501248310887
+      0.46220229009632996,
+      0.8058798502714787
      ],
-     "p_vs_50": 0.05387607216835022
+     "p_vs_50": 0.08431877195835114
     }
    },
    "benchmarks_returns": {
-    "buy_and_hold_same_windows_gross_pct": -10.477364014819512,
-    "buy_and_hold_same_windows_net_pct": -18.99521596532153,
+    "buy_and_hold_same_windows_gross_pct": -9.864219734306001,
+    "buy_and_hold_same_windows_net_pct": -18.718772899349656,
     "stay_in_cash_pct": 0.0,
-    "no_change_forecast_mean_abs_error_pct": 0.6221962255818716
+    "no_change_forecast_mean_abs_error_pct": 0.6217225776662689
    },
    "by_asset": [
     {
@@ -180,6 +180,11 @@
      "accuracy": 1.0
     },
     {
+     "symbol": "NIGHTUSDT",
+     "n": 2,
+     "accuracy": 0.5
+    },
+    {
      "symbol": "XRPUSDT",
      "n": 1,
      "accuracy": 0.0
@@ -200,11 +205,6 @@
      "accuracy": 0.0
     },
     {
-     "symbol": "NIGHTUSDT",
-     "n": 1,
-     "accuracy": 1.0
-    },
-    {
      "symbol": "LINKUSDT",
      "n": 1,
      "accuracy": 0.0
@@ -223,8 +223,8 @@
    "by_market_condition": [
     {
      "regime": "BTC 24h down / vol calm",
-     "n": 17,
-     "accuracy": 0.8235294117647058
+     "n": 18,
+     "accuracy": 0.7777777777777778
     },
     {
      "regime": "BTC 24h down / vol rising",
@@ -242,15 +242,15 @@
      "accuracy": 1.0
     }
    ],
-   "sample_size_note": "n=26: far too small for any conclusion; results are anecdotal."
+   "sample_size_note": "n=27: far too small for any conclusion; results are anecdotal."
   },
   "B": {
    "experiment": "B_60min",
    "forecasts": 7,
-   "gaps": 134,
+   "gaps": 151,
    "gap_reasons": {
-    "slot start missed by > 20 min": 20,
-    "no forecast in slot window": 114
+    "slot start missed by > 20 min": 21,
+    "no forecast in slot window": 130
    },
    "status_counts": {
     "VERIFIED": 7
@@ -454,10 +454,10 @@
   "G5": {
    "experiment": "G2_5min",
    "forecasts": 28,
-   "gaps": 1645,
+   "gaps": 1847,
    "gap_reasons": {
-    "no forecast in slot window": 1634,
-    "slot start missed by > 2 min": 11
+    "no forecast in slot window": 1835,
+    "slot start missed by > 2 min": 12
    },
    "status_counts": {
     "VERIFIED": 28
@@ -747,71 +747,71 @@
   },
   "G10": {
    "experiment": "G2_10min",
-   "forecasts": 22,
-   "gaps": 817,
+   "forecasts": 23,
+   "gaps": 917,
    "gap_reasons": {
-    "no forecast in slot window": 801,
+    "no forecast in slot window": 901,
     "slot start missed by > 5 min": 16
    },
    "status_counts": {
-    "VERIFIED": 21,
+    "VERIFIED": 22,
     "PENDING": 1
    },
-   "scored": 21,
+   "scored": 22,
    "first_forecast_utc": "2026-11-25T06:10:14.681Z",
-   "last_forecast_utc": "2026-12-01T01:54:11.160Z",
+   "last_forecast_utc": "2026-12-01T18:44:08.837Z",
    "model_versions": [
     "G2_10min-v1-lgbm_reg_huber"
    ],
    "accuracy": {
     "k": 15,
-    "n": 21,
-    "rate": 0.7142857142857143,
+    "n": 22,
+    "rate": 0.6818181818181818,
     "ci95": [
-     0.500432261771624,
-     0.8618632425437179
+     0.47318222782839336,
+     0.8363961264530752
     ],
-    "p_vs_50": 0.03917694091796875
+    "p_vs_50": 0.06690025329589844
    },
    "flat_outcomes": 2,
    "approximate_outcomes": 0,
-   "balanced_accuracy": 0.6642857142857144,
-   "frac_pred_up": 0.23809523809523808,
-   "mean_abs_pred_error_pct": 0.5467847513308856,
-   "mean_no_change_error_pct": 0.5536039773469852,
-   "error_ratio_vs_no_change": 0.9876821224284205,
+   "balanced_accuracy": 0.6309523809523809,
+   "frac_pred_up": 0.22727272727272727,
+   "mean_abs_pred_error_pct": 0.5469546772375433,
+   "mean_no_change_error_pct": 0.5526964451715466,
+   "error_ratio_vs_no_change": 0.9896113536025709,
    "coverage_pi50": {
     "k": 10,
-    "n": 21,
-    "rate": 0.47619047619047616,
+    "n": 22,
+    "rate": 0.45454545454545453,
     "ci95": [
-     0.28343712296762946,
-     0.6763078209973324
+     0.26920014432004846,
+     0.6534052671095845
     ],
-    "p_vs_50": 0.6681880950927734
+    "p_vs_50": 0.7382664680480957
    },
    "coverage_pi80": {
     "k": 15,
-    "n": 21,
-    "rate": 0.7142857142857143,
+    "n": 22,
+    "rate": 0.6818181818181818,
     "ci95": [
-     0.500432261771624,
-     0.8618632425437179
+     0.47318222782839336,
+     0.8363961264530752
     ],
-    "p_vs_50": 0.03917694091796875
+    "p_vs_50": 0.06690025329589844
    },
-   "brier": 0.24848993215080334,
-   "brier_skill_vs_0.5": 0.006040271396786645,
+   "brier": 0.2492421052420094,
+   "brier_skill_vs_0.5": 0.0030315790319623837,
    "reliability": [
     {
      "lo": 0.4,
      "hi": 0.6000000000000001,
-     "n": 21,
-     "mean_p": 0.4946615198697597,
-     "freq": 0.23809523809523808
+     "n": 22,
+     "mean_p": 0.49423062522906186,
+     "freq": 0.2727272727272727
     }
    ],
-   "mean_p_direction": 0.512445834419264,
+   "mean_p_direction": 0.5125536675013698,
    "max_win_streak": 5,
    "max_loss_streak": 2,
    "paper_long_only": {
@@ -822,75 +822,75 @@
     "note": "Spot long-only: positions only when the frozen forecast was UP with expected move > costs."
    },
    "hypothetical_direction_bets": {
-    "gross_total_pct": 10.279893478556657,
-    "net_total_pct": 3.3224943880847944,
-    "mean_net_bps": 15.82140184802283,
-    "max_drawdown_net_pct": 0.9967929696447393,
-    "short_count": 16,
+    "gross_total_pct": 9.743392233107329,
+    "net_total_pct": 2.462101412205676,
+    "mean_net_bps": 11.191370055480345,
+    "max_drawdown_net_pct": 1.034182213715219,
+    "short_count": 17,
     "note": "Trades every forecast in its predicted direction. Shorts are theoretical (margin/borrow) and NOT executable on spot."
    },
    "gross_direction_return": {
-    "mean_bps": 48.951873707412645,
-    "t_stat": 4.625775261563231,
-    "p_gt_0": 1.8659989865499327e-06
+    "mean_bps": 44.28814651412422,
+    "t_stat": 4.0948419876220346,
+    "p_gt_0": 2.1122820441532575e-05
    },
    "benchmarks_accuracy": {
     "random_direction(seeded)": {
-     "k": 7,
-     "n": 21,
-     "rate": 0.3333333333333333,
+     "k": 8,
+     "n": 22,
+     "rate": 0.36363636363636365,
      "ci95": [
-      0.17194536432683688,
-      0.5462692434278971
+      0.19732972772607899,
+      0.5704865065628195
      ],
-     "p_vs_50": 0.9608230590820312
+     "p_vs_50": 0.9330997467041016
     },
     "always_up": {
-     "k": 5,
-     "n": 21,
-     "rate": 0.23809523809523808,
+     "k": 6,
+     "n": 22,
+     "rate": 0.2727272727272727,
      "ci95": [
-      0.10627856389112261,
-      0.45091581972345923
+      0.1315058201581444,
+      0.4815212369900198
      ],
-     "p_vs_50": 0.996401309967041
+     "p_vs_50": 0.9915497303009033
     },
     "always_down": {
      "k": 14,
-     "n": 21,
-     "rate": 0.6666666666666666,
+     "n": 22,
+     "rate": 0.6363636363636364,
      "ci95": [
-      0.45373075657210293,
-      0.8280546356731631
+      0.4295134934371804,
+      0.802670272273921
      ],
-     "p_vs_50": 0.09462356567382812
+     "p_vs_50": 0.14313936233520508
     },
     "simple_momentum": {
-     "k": 5,
-     "n": 20,
-     "rate": 0.25,
+     "k": 6,
+     "n": 21,
+     "rate": 0.2857142857142857,
      "ci95": [
-      0.11186005278940309,
-      0.4687050099580636
+      0.13813675745628204,
+      0.49956773822837586
      ],
-     "p_vs_50": 0.9940910339355469
+     "p_vs_50": 0.9866981506347656
     },
     "simple_mean_reversion": {
      "k": 13,
-     "n": 20,
-     "rate": 0.65,
+     "n": 21,
+     "rate": 0.6190476190476191,
      "ci95": [
-      0.43285051021946463,
-      0.8188104521320554
+      0.40878295815501514,
+      0.7924923220201749
      ],
-     "p_vs_50": 0.13158798217773438
+     "p_vs_50": 0.19165515899658203
     }
    },
    "benchmarks_returns": {
-    "buy_and_hold_same_windows_gross_pct": -5.905021272834576,
-    "buy_and_hold_same_windows_net_pct": -12.857087029973105,
+    "buy_and_hold_same_windows_gross_pct": -5.368520027385248,
+    "buy_and_hold_same_windows_net_pct": -12.644144181620234,
     "stay_in_cash_pct": 0.0,
-    "no_change_forecast_mean_abs_error_pct": 0.5536039773469852
+    "no_change_forecast_mean_abs_error_pct": 0.5526964451715466
    },
    "by_asset": [
     {
@@ -957,13 +957,18 @@
      "symbol": "BCHUSDT",
      "n": 1,
      "accuracy": 1.0
+    },
+    {
+     "symbol": "NIGHTUSDT",
+     "n": 1,
+     "accuracy": 0.0
     }
    ],
    "by_market_condition": [
     {
      "regime": "BTC 24h down / vol calm",
-     "n": 12,
-     "accuracy": 0.8333333333333334
+     "n": 13,
+     "accuracy": 0.7692307692307693
     },
     {
      "regime": "BTC 24h down / vol rising",
@@ -982,63 +987,63 @@
     }
    ],
    "three_class": {
-    "n": 21,
-    "brier3": 0.4371345501389326,
+    "n": 22,
+    "brier3": 0.46092755128551255,
     "outcomes": {
      "DOWN": 7,
      "SIDEWAYS": 11,
-     "UP": 3
+     "UP": 4
     },
-    "argmax_accuracy": 0.8095238095238095,
+    "argmax_accuracy": 0.7727272727272727,
     "uniform_brier3": 0.6666666666666666
    },
    "touch": {
     "+0.25%": {
-     "n": 21,
-     "mean_p": 0.5254875173549743,
-     "hit_rate": 0.42857142857142855,
-     "brier": 0.16307300702863894
+     "n": 22,
+     "mean_p": 0.5221893064763754,
+     "hit_rate": 0.45454545454545453,
+     "brier": 0.16926464310854616
     },
     "+0.5%": {
-     "n": 21,
-     "mean_p": 0.32513546462323883,
-     "hit_rate": 0.2857142857142857,
-     "brier": 0.12151804503504028
+     "n": 22,
+     "mean_p": 0.3186352625675813,
+     "hit_rate": 0.3181818181818182,
+     "brier": 0.14639948250752444
     },
     "+1%": {
-     "n": 21,
-     "mean_p": 0.16085058954786405,
-     "hit_rate": 0.19047619047619047,
-     "brier": 0.11717745217772785
+     "n": 22,
+     "mean_p": 0.1561080008893971,
+     "hit_rate": 0.18181818181818182,
+     "brier": 0.11199637668783038
     },
     "-0.25%": {
-     "n": 21,
-     "mean_p": 0.5436380287182176,
-     "hit_rate": 0.6190476190476191,
-     "brier": 0.14870866587702403
+     "n": 22,
+     "mean_p": 0.5412362082048887,
+     "hit_rate": 0.5909090909090909,
+     "brier": 0.1528983926391799
     },
     "-0.5%": {
-     "n": 21,
-     "mean_p": 0.3381953879686209,
-     "hit_rate": 0.42857142857142855,
-     "brier": 0.13594010741628224
+     "n": 22,
+     "mean_p": 0.3314570211916519,
+     "hit_rate": 0.4090909090909091,
+     "brier": 0.13140107996747244
     },
     "-1%": {
-     "n": 21,
-     "mean_p": 0.16719311025679293,
-     "hit_rate": 0.19047619047619047,
-     "brier": 0.1412872240851853
+     "n": 22,
+     "mean_p": 0.16204661718562957,
+     "hit_rate": 0.18181818181818182,
+     "brier": 0.13499747704744766
     }
    },
-   "sample_size_note": "n=21: far too small for any conclusion; results are anecdotal."
+   "sample_size_note": "n=22: far too small for any conclusion; results are anecdotal."
   },
   "G60": {
    "experiment": "G2_60min",
    "forecasts": 6,
-   "gaps": 134,
+   "gaps": 151,
    "gap_reasons": {
-    "slot start missed by > 20 min": 20,
-    "no forecast in slot window": 114
+    "slot start missed by > 20 min": 21,
+    "no forecast in slot window": 130
    },
    "status_counts": {
     "VERIFIED": 6
@@ -1285,10 +1290,10 @@
   "G240": {
    "experiment": "G2_240min",
    "forecasts": 7,
-   "gaps": 28,
+   "gaps": 32,
    "gap_reasons": {
-    "no forecast in slot window": 17,
-    "slot start missed by > 60 min": 11
+    "no forecast in slot window": 20,
+    "slot start missed by > 60 min": 12
    },
    "status_counts": {
     "VERIFIED": 7
@@ -1541,64 +1546,64 @@
     "slot start missed by > 180 min": 1
    },
    "status_counts": {
-    "VERIFIED": 2,
-    "PENDING": 2
+    "VERIFIED": 3,
+    "PENDING": 1
    },
-   "scored": 2,
+   "scored": 3,
    "first_forecast_utc": "2026-11-27T00:01:40.139Z",
    "last_forecast_utc": "2026-12-01T01:54:12.639Z",
    "model_versions": [
     "G2_1440min-v1-quiet_drift"
    ],
    "accuracy": {
-    "k": 1,
-    "n": 2,
-    "rate": 0.5,
+    "k": 2,
+    "n": 3,
+    "rate": 0.6666666666666666,
     "ci95": [
-     0.09452865480086614,
-     0.9054713451991339
+     0.2076549551264879,
+     0.9385096847238394
     ],
-    "p_vs_50": 0.75
+    "p_vs_50": 0.5
    },
    "flat_outcomes": 0,
    "approximate_outcomes": 0,
-   "balanced_accuracy": 0.5,
-   "frac_pred_up": 1.0,
-   "mean_abs_pred_error_pct": 3.77484706080598,
-   "mean_no_change_error_pct": 3.1763523705067023,
-   "error_ratio_vs_no_change": 1.1884220075381007,
+   "balanced_accuracy": 0.75,
+   "frac_pred_up": 0.6666666666666666,
+   "mean_abs_pred_error_pct": 2.7486881773937206,
+   "mean_no_change_error_pct": 2.4528627367874756,
+   "error_ratio_vs_no_change": 1.120604156184332,
    "coverage_pi50": {
-    "k": 1,
-    "n": 2,
-    "rate": 0.5,
+    "k": 2,
+    "n": 3,
+    "rate": 0.6666666666666666,
     "ci95": [
-     0.09452865480086614,
-     0.9054713451991339
+     0.2076549551264879,
+     0.9385096847238394
     ],
-    "p_vs_50": 0.75
+    "p_vs_50": 0.5
    },
    "coverage_pi80": {
-    "k": 2,
-    "n": 2,
+    "k": 3,
+    "n": 3,
     "rate": 1.0,
     "ci95": [
-     0.34237195288961925,
+     0.43849391955098227,
      1.0
     ],
-    "p_vs_50": 0.25
+    "p_vs_50": 0.125
    },
-   "brier": 0.2483850517439879,
-   "brier_skill_vs_0.5": 0.006459793024048421,
+   "brier": 0.23625477565970743,
+   "brier_skill_vs_0.5": 0.05498089736117029,
    "reliability": [
     {
      "lo": 0.4,
      "hi": 0.6000000000000001,
-     "n": 2,
-     "mean_p": 0.532768836003481,
-     "freq": 0.5
+     "n": 3,
+     "mean_p": 0.5086553254684398,
+     "freq": 0.3333333333333333
     }
    ],
-   "mean_p_direction": 0.532768836003481,
+   "mean_p_direction": 0.5350364558695349,
    "max_win_streak": 1,
    "max_loss_streak": 1,
    "paper_long_only": {
@@ -1609,75 +1614,75 @@
     "note": "Spot long-only: positions only when the frozen forecast was UP with expected move > costs."
    },
    "hypothetical_direction_bets": {
-    "gross_total_pct": -2.248309132579219,
-    "net_total_pct": -2.7513132427486773,
-    "mean_net_bps": -137.56566213743386,
+    "gross_total_pct": -1.2524429168708335,
+    "net_total_pct": -2.1280804724705695,
+    "mean_net_bps": -70.93601574901898,
     "max_drawdown_net_pct": 4.454349665925051,
-    "short_count": 0,
+    "short_count": 1,
     "note": "Trades every forecast in its predicted direction. Shorts are theoretical (margin/borrow) and NOT executable on spot."
    },
    "gross_direction_return": {
-    "mean_bps": null,
-    "t_stat": NaN,
-    "p_gt_0": NaN
+    "mean_bps": -41.748097229027785,
+    "t_stat": -0.4502833422883408,
+    "p_gt_0": 0.6737469257331126
    },
    "benchmarks_accuracy": {
     "random_direction(seeded)": {
-     "k": 1,
-     "n": 2,
-     "rate": 0.5,
+     "k": 2,
+     "n": 3,
+     "rate": 0.6666666666666666,
      "ci95": [
-      0.09452865480086614,
-      0.9054713451991339
+      0.2076549551264879,
+      0.9385096847238394
      ],
-     "p_vs_50": 0.75
+     "p_vs_50": 0.5
     },
     "always_up": {
      "k": 1,
-     "n": 2,
-     "rate": 0.5,
+     "n": 3,
+     "rate": 0.3333333333333333,
      "ci95": [
-      0.09452865480086614,
-      0.9054713451991339
+      0.0614903152761605,
+      0.7923450448735121
      ],
-     "p_vs_50": 0.75
+     "p_vs_50": 0.875
     },
     "always_down": {
-     "k": 1,
-     "n": 2,
-     "rate": 0.5,
+     "k": 2,
+     "n": 3,
+     "rate": 0.6666666666666666,
      "ci95": [
-      0.09452865480086614,
-      0.9054713451991339
+      0.2076549551264879,
+      0.9385096847238394
      ],
-     "p_vs_50": 0.75
+     "p_vs_50": 0.5
     },
     "simple_momentum": {
-     "k": 1,
-     "n": 2,
-     "rate": 0.5,
+     "k": 2,
+     "n": 3,
+     "rate": 0.6666666666666666,
      "ci95": [
-      0.09452865480086614,
-      0.9054713451991339
+      0.2076549551264879,
+      0.9385096847238394
      ],
-     "p_vs_50": 0.75
+     "p_vs_50": 0.5
     },
     "simple_mean_reversion": {
      "k": 1,
-     "n": 2,
-     "rate": 0.5,
+     "n": 3,
+     "rate": 0.3333333333333333,
      "ci95": [
-      0.09452865480086614,
-      0.9054713451991339
+      0.0614903152761605,
+      0.7923450448735121
      ],
-     "p_vs_50": 0.75
+     "p_vs_50": 0.875
     }
    },
    "benchmarks_returns": {
-    "buy_and_hold_same_windows_gross_pct": -2.248309132579219,
-    "buy_and_hold_same_windows_net_pct": -2.7513132427486773,
+    "buy_and_hold_same_windows_gross_pct": -3.2441753482876043,
+    "buy_and_hold_same_windows_net_pct": -4.0718129038873405,
     "stay_in_cash_pct": 0.0,
-    "no_change_forecast_mean_abs_error_pct": 3.1763523705067023
+    "no_change_forecast_mean_abs_error_pct": 2.4528627367874756
    },
    "by_asset": [
     {
@@ -1689,6 +1694,11 @@
      "symbol": "ZECUSDT",
      "n": 1,
      "accuracy": 0.0
+    },
+    {
+     "symbol": "NIGHTUSDT",
+     "n": 1,
+     "accuracy": 1.0
     }
    ],
    "by_market_condition": [
@@ -1701,65 +1711,71 @@
      "regime": "BTC 24h down / vol calm",
      "n": 1,
      "accuracy": 0.0
+    },
+    {
+     "regime": "BTC 24h up / vol rising",
+     "n": 1,
+     "accuracy": 1.0
     }
    ],
    "three_class": {
-    "n": 2,
-    "brier3": 0.6342354145903943,
+    "n": 3,
+    "brier3": 0.7681602626551319,
     "outcomes": {
      "UP": 1,
-     "DOWN": 1
+     "DOWN": 1,
+     "SIDEWAYS": 1
     },
-    "argmax_accuracy": 0.5,
+    "argmax_accuracy": 0.3333333333333333,
     "uniform_brier3": 0.6666666666666666
    },
    "touch": {
     "+10%": {
-     "n": 2,
-     "mean_p": 0.13482768636466216,
+     "n": 3,
+     "mean_p": 0.15353303992899306,
      "hit_rate": 0.0,
-     "brier": 0.021875900460200975
+     "brier": 0.02673710515360654
     },
     "+2%": {
-     "n": 2,
-     "mean_p": 0.7096554834677857,
-     "hit_rate": 0.5,
-     "brier": 0.41635687292358453
+     "n": 3,
+     "mean_p": 0.744909658423137,
+     "hit_rate": 0.3333333333333333,
+     "brier": 0.4992067580540982
     },
     "+5%": {
-     "n": 2,
-     "mean_p": 0.34109036752697547,
-     "hit_rate": 0.5,
-     "brier": 0.41082726819430354
+     "n": 3,
+     "mean_p": 0.3789167900370966,
+     "hit_rate": 0.3333333333333333,
+     "brier": 0.3427626965015898
     },
     "-10%": {
-     "n": 2,
-     "mean_p": 0.08957955389106974,
+     "n": 3,
+     "mean_p": 0.12261188779234357,
      "hit_rate": 0.0,
-     "brier": 0.009705942666632668
+     "brier": 0.018336909321472476
     },
     "-2%": {
-     "n": 2,
-     "mean_p": 0.6973076242105813,
-     "hit_rate": 0.5,
-     "brier": 0.19108120465428677
+     "n": 3,
+     "mean_p": 0.7536662535217872,
+     "hit_rate": 0.6666666666666666,
+     "brier": 0.13333859171183096
     },
     "-5%": {
-     "n": 2,
-     "mean_p": 0.2813476944663623,
-     "hit_rate": 0.5,
-     "brier": 0.20380005992518835
+     "n": 3,
+     "mean_p": 0.35211967754141743,
+     "hit_rate": 0.6666666666666666,
+     "brier": 0.22132554185670572
     }
    },
-   "sample_size_note": "n=2: far too small for any conclusion; results are anecdotal."
+   "sample_size_note": "n=3: far too small for any conclusion; results are anecdotal."
   },
   "KXB0": {
    "experiment": "KX_BTC_without",
    "forecasts": 4,
-   "gaps": 554,
+   "gaps": 621,
    "gap_reasons": {
-    "no forecast in slot window": 530,
-    "slot start missed by > 5 min": 24
+    "no forecast in slot window": 596,
+    "slot start missed by > 5 min": 25
    },
    "status_counts": {
     "VERIFIED": 4
@@ -1898,10 +1914,10 @@
   "KXB1": {
    "experiment": "KX_BTC_with",
    "forecasts": 4,
-   "gaps": 554,
+   "gaps": 621,
    "gap_reasons": {
-    "no forecast in slot window": 530,
-    "slot start missed by > 5 min": 24
+    "no forecast in slot window": 596,
+    "slot start missed by > 5 min": 25
    },
    "status_counts": {
     "VERIFIED": 4
@@ -2040,10 +2056,10 @@
   "KXE0": {
    "experiment": "KX_ETH_without",
    "forecasts": 4,
-   "gaps": 554,
+   "gaps": 621,
    "gap_reasons": {
-    "no forecast in slot window": 530,
-    "slot start missed by > 5 min": 24
+    "no forecast in slot window": 596,
+    "slot start missed by > 5 min": 25
    },
    "status_counts": {
     "VERIFIED": 4
@@ -2129,7 +2145,7 @@
    },
    "gross_direction_return": {
     "mean_bps": -14.680175774039183,
-    "t_stat": -1.01041954505306,
+    "t_stat": -1.0104195450530598,
     "p_gt_0": 0.8438528361633268
    },
    "benchmarks_accuracy": {
@@ -2189,10 +2205,10 @@
   "KXE1": {
    "experiment": "KX_ETH_with",
    "forecasts": 4,
-   "gaps": 554,
+   "gaps": 621,
    "gap_reasons": {
-    "no forecast in slot window": 530,
-    "slot start missed by > 5 min": 24
+    "no forecast in slot window": 596,
+    "slot start missed by > 5 min": 25
    },
    "status_counts": {
     "VERIFIED": 4
@@ -2278,7 +2294,7 @@
    },
    "gross_direction_return": {
     "mean_bps": -14.680175774039183,
-    "t_stat": -1.01041954505306,
+    "t_stat": -1.0104195450530598,
     "p_gt_0": 0.8438528361633268
    },
    "benchmarks_accuracy": {
