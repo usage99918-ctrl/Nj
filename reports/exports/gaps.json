@@ -41718,5 +41718,4629 @@
   "recorded_ms": 1796040470670,
   "slot_ms": 1796040000000,
   "slot_utc": "2026-11-30T12:00:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796040600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035598,
+  "slot_ms": 1796040600000,
+  "slot_utc": "2026-11-30T12:10:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796040900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035599,
+  "slot_ms": 1796040900000,
+  "slot_utc": "2026-11-30T12:15:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796041200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035600,
+  "slot_ms": 1796041200000,
+  "slot_utc": "2026-11-30T12:20:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796041500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035601,
+  "slot_ms": 1796041500000,
+  "slot_utc": "2026-11-30T12:25:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796041800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035602,
+  "slot_ms": 1796041800000,
+  "slot_utc": "2026-11-30T12:30:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796042100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035603,
+  "slot_ms": 1796042100000,
+  "slot_utc": "2026-11-30T12:35:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796042400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035604,
+  "slot_ms": 1796042400000,
+  "slot_utc": "2026-11-30T12:40:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796042700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035605,
+  "slot_ms": 1796042700000,
+  "slot_utc": "2026-11-30T12:45:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796043000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035606,
+  "slot_ms": 1796043000000,
+  "slot_utc": "2026-11-30T12:50:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796043300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035607,
+  "slot_ms": 1796043300000,
+  "slot_utc": "2026-11-30T12:55:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796043600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035608,
+  "slot_ms": 1796043600000,
+  "slot_utc": "2026-11-30T13:00:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796043900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035609,
+  "slot_ms": 1796043900000,
+  "slot_utc": "2026-11-30T13:05:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796044200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035610,
+  "slot_ms": 1796044200000,
+  "slot_utc": "2026-11-30T13:10:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796044500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035611,
+  "slot_ms": 1796044500000,
+  "slot_utc": "2026-11-30T13:15:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796044800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035612,
+  "slot_ms": 1796044800000,
+  "slot_utc": "2026-11-30T13:20:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796045100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035613,
+  "slot_ms": 1796045100000,
+  "slot_utc": "2026-11-30T13:25:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796045400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035614,
+  "slot_ms": 1796045400000,
+  "slot_utc": "2026-11-30T13:30:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796045700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035614,
+  "slot_ms": 1796045700000,
+  "slot_utc": "2026-11-30T13:35:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796046000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035615,
+  "slot_ms": 1796046000000,
+  "slot_utc": "2026-11-30T13:40:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796046300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035616,
+  "slot_ms": 1796046300000,
+  "slot_utc": "2026-11-30T13:45:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796046600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035617,
+  "slot_ms": 1796046600000,
+  "slot_utc": "2026-11-30T13:50:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796046900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035618,
+  "slot_ms": 1796046900000,
+  "slot_utc": "2026-11-30T13:55:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796047200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035619,
+  "slot_ms": 1796047200000,
+  "slot_utc": "2026-11-30T14:00:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796047500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035620,
+  "slot_ms": 1796047500000,
+  "slot_utc": "2026-11-30T14:05:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796047800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035621,
+  "slot_ms": 1796047800000,
+  "slot_utc": "2026-11-30T14:10:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796048100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035622,
+  "slot_ms": 1796048100000,
+  "slot_utc": "2026-11-30T14:15:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796048400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035623,
+  "slot_ms": 1796048400000,
+  "slot_utc": "2026-11-30T14:20:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796048700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035624,
+  "slot_ms": 1796048700000,
+  "slot_utc": "2026-11-30T14:25:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796049000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035624,
+  "slot_ms": 1796049000000,
+  "slot_utc": "2026-11-30T14:30:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796049300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035625,
+  "slot_ms": 1796049300000,
+  "slot_utc": "2026-11-30T14:35:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796049600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035626,
+  "slot_ms": 1796049600000,
+  "slot_utc": "2026-11-30T14:40:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796049900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035627,
+  "slot_ms": 1796049900000,
+  "slot_utc": "2026-11-30T14:45:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796050200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035628,
+  "slot_ms": 1796050200000,
+  "slot_utc": "2026-11-30T14:50:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796050500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035629,
+  "slot_ms": 1796050500000,
+  "slot_utc": "2026-11-30T14:55:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796050800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035630,
+  "slot_ms": 1796050800000,
+  "slot_utc": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796051100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035631,
+  "slot_ms": 1796051100000,
+  "slot_utc": "2026-11-30T15:05:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796051400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035632,
+  "slot_ms": 1796051400000,
+  "slot_utc": "2026-11-30T15:10:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796051700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035633,
+  "slot_ms": 1796051700000,
+  "slot_utc": "2026-11-30T15:15:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796052000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035633,
+  "slot_ms": 1796052000000,
+  "slot_utc": "2026-11-30T15:20:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796052300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035634,
+  "slot_ms": 1796052300000,
+  "slot_utc": "2026-11-30T15:25:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796052600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035636,
+  "slot_ms": 1796052600000,
+  "slot_utc": "2026-11-30T15:30:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796052900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035637,
+  "slot_ms": 1796052900000,
+  "slot_utc": "2026-11-30T15:35:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796053200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035638,
+  "slot_ms": 1796053200000,
+  "slot_utc": "2026-11-30T15:40:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796053500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035639,
+  "slot_ms": 1796053500000,
+  "slot_utc": "2026-11-30T15:45:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796053800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035640,
+  "slot_ms": 1796053800000,
+  "slot_utc": "2026-11-30T15:50:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796054100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035641,
+  "slot_ms": 1796054100000,
+  "slot_utc": "2026-11-30T15:55:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796054400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035642,
+  "slot_ms": 1796054400000,
+  "slot_utc": "2026-11-30T16:00:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796054700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035643,
+  "slot_ms": 1796054700000,
+  "slot_utc": "2026-11-30T16:05:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796055000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035644,
+  "slot_ms": 1796055000000,
+  "slot_utc": "2026-11-30T16:10:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796055300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035645,
+  "slot_ms": 1796055300000,
+  "slot_utc": "2026-11-30T16:15:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796055600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035646,
+  "slot_ms": 1796055600000,
+  "slot_utc": "2026-11-30T16:20:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796055900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035647,
+  "slot_ms": 1796055900000,
+  "slot_utc": "2026-11-30T16:25:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796056200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035648,
+  "slot_ms": 1796056200000,
+  "slot_utc": "2026-11-30T16:30:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796056500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035649,
+  "slot_ms": 1796056500000,
+  "slot_utc": "2026-11-30T16:35:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796056800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035650,
+  "slot_ms": 1796056800000,
+  "slot_utc": "2026-11-30T16:40:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796057100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035651,
+  "slot_ms": 1796057100000,
+  "slot_utc": "2026-11-30T16:45:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796057400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035652,
+  "slot_ms": 1796057400000,
+  "slot_utc": "2026-11-30T16:50:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796057700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035653,
+  "slot_ms": 1796057700000,
+  "slot_utc": "2026-11-30T16:55:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796058000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035654,
+  "slot_ms": 1796058000000,
+  "slot_utc": "2026-11-30T17:00:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796058300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035655,
+  "slot_ms": 1796058300000,
+  "slot_utc": "2026-11-30T17:05:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796058600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035656,
+  "slot_ms": 1796058600000,
+  "slot_utc": "2026-11-30T17:10:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796058900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035657,
+  "slot_ms": 1796058900000,
+  "slot_utc": "2026-11-30T17:15:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796059200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035658,
+  "slot_ms": 1796059200000,
+  "slot_utc": "2026-11-30T17:20:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796059500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035659,
+  "slot_ms": 1796059500000,
+  "slot_utc": "2026-11-30T17:25:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796059800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035660,
+  "slot_ms": 1796059800000,
+  "slot_utc": "2026-11-30T17:30:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796060100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035661,
+  "slot_ms": 1796060100000,
+  "slot_utc": "2026-11-30T17:35:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796060400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035662,
+  "slot_ms": 1796060400000,
+  "slot_utc": "2026-11-30T17:40:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796060700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035663,
+  "slot_ms": 1796060700000,
+  "slot_utc": "2026-11-30T17:45:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796061000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035664,
+  "slot_ms": 1796061000000,
+  "slot_utc": "2026-11-30T17:50:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796061300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035665,
+  "slot_ms": 1796061300000,
+  "slot_utc": "2026-11-30T17:55:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796061600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035666,
+  "slot_ms": 1796061600000,
+  "slot_utc": "2026-11-30T18:00:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796061900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035667,
+  "slot_ms": 1796061900000,
+  "slot_utc": "2026-11-30T18:05:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796062200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035667,
+  "slot_ms": 1796062200000,
+  "slot_utc": "2026-11-30T18:10:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796062500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035668,
+  "slot_ms": 1796062500000,
+  "slot_utc": "2026-11-30T18:15:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796062800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035669,
+  "slot_ms": 1796062800000,
+  "slot_utc": "2026-11-30T18:20:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796063100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035670,
+  "slot_ms": 1796063100000,
+  "slot_utc": "2026-11-30T18:25:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796063400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035671,
+  "slot_ms": 1796063400000,
+  "slot_utc": "2026-11-30T18:30:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796063700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035672,
+  "slot_ms": 1796063700000,
+  "slot_utc": "2026-11-30T18:35:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796064000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035673,
+  "slot_ms": 1796064000000,
+  "slot_utc": "2026-11-30T18:40:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796064300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035674,
+  "slot_ms": 1796064300000,
+  "slot_utc": "2026-11-30T18:45:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796064600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035675,
+  "slot_ms": 1796064600000,
+  "slot_utc": "2026-11-30T18:50:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796064900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035676,
+  "slot_ms": 1796064900000,
+  "slot_utc": "2026-11-30T18:55:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796065200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035677,
+  "slot_ms": 1796065200000,
+  "slot_utc": "2026-11-30T19:00:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796065500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035678,
+  "slot_ms": 1796065500000,
+  "slot_utc": "2026-11-30T19:05:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796065800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035679,
+  "slot_ms": 1796065800000,
+  "slot_utc": "2026-11-30T19:10:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796066100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035680,
+  "slot_ms": 1796066100000,
+  "slot_utc": "2026-11-30T19:15:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796066400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035681,
+  "slot_ms": 1796066400000,
+  "slot_utc": "2026-11-30T19:20:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796066700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035682,
+  "slot_ms": 1796066700000,
+  "slot_utc": "2026-11-30T19:25:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796067000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035683,
+  "slot_ms": 1796067000000,
+  "slot_utc": "2026-11-30T19:30:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796067300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035684,
+  "slot_ms": 1796067300000,
+  "slot_utc": "2026-11-30T19:35:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796067600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035686,
+  "slot_ms": 1796067600000,
+  "slot_utc": "2026-11-30T19:40:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796067900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035687,
+  "slot_ms": 1796067900000,
+  "slot_utc": "2026-11-30T19:45:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796068200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035688,
+  "slot_ms": 1796068200000,
+  "slot_utc": "2026-11-30T19:50:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796068500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035689,
+  "slot_ms": 1796068500000,
+  "slot_utc": "2026-11-30T19:55:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796068800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035690,
+  "slot_ms": 1796068800000,
+  "slot_utc": "2026-11-30T20:00:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796069100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035691,
+  "slot_ms": 1796069100000,
+  "slot_utc": "2026-11-30T20:05:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796069400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035693,
+  "slot_ms": 1796069400000,
+  "slot_utc": "2026-11-30T20:10:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796069700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035694,
+  "slot_ms": 1796069700000,
+  "slot_utc": "2026-11-30T20:15:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796070000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035696,
+  "slot_ms": 1796070000000,
+  "slot_utc": "2026-11-30T20:20:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796070300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035697,
+  "slot_ms": 1796070300000,
+  "slot_utc": "2026-11-30T20:25:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796070600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035698,
+  "slot_ms": 1796070600000,
+  "slot_utc": "2026-11-30T20:30:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796070900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035699,
+  "slot_ms": 1796070900000,
+  "slot_utc": "2026-11-30T20:35:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796071200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035701,
+  "slot_ms": 1796071200000,
+  "slot_utc": "2026-11-30T20:40:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796071500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035702,
+  "slot_ms": 1796071500000,
+  "slot_utc": "2026-11-30T20:45:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796071800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035703,
+  "slot_ms": 1796071800000,
+  "slot_utc": "2026-11-30T20:50:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796072100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035704,
+  "slot_ms": 1796072100000,
+  "slot_utc": "2026-11-30T20:55:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796072400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035705,
+  "slot_ms": 1796072400000,
+  "slot_utc": "2026-11-30T21:00:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796072700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035706,
+  "slot_ms": 1796072700000,
+  "slot_utc": "2026-11-30T21:05:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796073000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035707,
+  "slot_ms": 1796073000000,
+  "slot_utc": "2026-11-30T21:10:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796073300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035708,
+  "slot_ms": 1796073300000,
+  "slot_utc": "2026-11-30T21:15:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796073600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035709,
+  "slot_ms": 1796073600000,
+  "slot_utc": "2026-11-30T21:20:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796073900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035710,
+  "slot_ms": 1796073900000,
+  "slot_utc": "2026-11-30T21:25:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796074200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035712,
+  "slot_ms": 1796074200000,
+  "slot_utc": "2026-11-30T21:30:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796074500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035713,
+  "slot_ms": 1796074500000,
+  "slot_utc": "2026-11-30T21:35:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796074800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035714,
+  "slot_ms": 1796074800000,
+  "slot_utc": "2026-11-30T21:40:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796075100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035715,
+  "slot_ms": 1796075100000,
+  "slot_utc": "2026-11-30T21:45:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796075400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035716,
+  "slot_ms": 1796075400000,
+  "slot_utc": "2026-11-30T21:50:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796075700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035717,
+  "slot_ms": 1796075700000,
+  "slot_utc": "2026-11-30T21:55:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796076000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035718,
+  "slot_ms": 1796076000000,
+  "slot_utc": "2026-11-30T22:00:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796076300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035719,
+  "slot_ms": 1796076300000,
+  "slot_utc": "2026-11-30T22:05:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796076600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035720,
+  "slot_ms": 1796076600000,
+  "slot_utc": "2026-11-30T22:10:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796076900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035721,
+  "slot_ms": 1796076900000,
+  "slot_utc": "2026-11-30T22:15:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796077200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035722,
+  "slot_ms": 1796077200000,
+  "slot_utc": "2026-11-30T22:20:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796077500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035723,
+  "slot_ms": 1796077500000,
+  "slot_utc": "2026-11-30T22:25:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796077800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035724,
+  "slot_ms": 1796077800000,
+  "slot_utc": "2026-11-30T22:30:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796078100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035724,
+  "slot_ms": 1796078100000,
+  "slot_utc": "2026-11-30T22:35:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796078400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035725,
+  "slot_ms": 1796078400000,
+  "slot_utc": "2026-11-30T22:40:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796078700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035726,
+  "slot_ms": 1796078700000,
+  "slot_utc": "2026-11-30T22:45:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796079000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035727,
+  "slot_ms": 1796079000000,
+  "slot_utc": "2026-11-30T22:50:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796079300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035728,
+  "slot_ms": 1796079300000,
+  "slot_utc": "2026-11-30T22:55:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796079600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035729,
+  "slot_ms": 1796079600000,
+  "slot_utc": "2026-11-30T23:00:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796079900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035730,
+  "slot_ms": 1796079900000,
+  "slot_utc": "2026-11-30T23:05:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796080200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035731,
+  "slot_ms": 1796080200000,
+  "slot_utc": "2026-11-30T23:10:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796080500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035732,
+  "slot_ms": 1796080500000,
+  "slot_utc": "2026-11-30T23:15:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796080800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035733,
+  "slot_ms": 1796080800000,
+  "slot_utc": "2026-11-30T23:20:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796081100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035734,
+  "slot_ms": 1796081100000,
+  "slot_utc": "2026-11-30T23:25:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796081400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035735,
+  "slot_ms": 1796081400000,
+  "slot_utc": "2026-11-30T23:30:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796081700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035736,
+  "slot_ms": 1796081700000,
+  "slot_utc": "2026-11-30T23:35:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796082000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035737,
+  "slot_ms": 1796082000000,
+  "slot_utc": "2026-11-30T23:40:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796082300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035738,
+  "slot_ms": 1796082300000,
+  "slot_utc": "2026-11-30T23:45:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796082600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035739,
+  "slot_ms": 1796082600000,
+  "slot_utc": "2026-11-30T23:50:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796082900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035740,
+  "slot_ms": 1796082900000,
+  "slot_utc": "2026-11-30T23:55:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796083200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035741,
+  "slot_ms": 1796083200000,
+  "slot_utc": "2026-12-01T00:00:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796083500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035742,
+  "slot_ms": 1796083500000,
+  "slot_utc": "2026-12-01T00:05:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796083800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035743,
+  "slot_ms": 1796083800000,
+  "slot_utc": "2026-12-01T00:10:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796084100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035744,
+  "slot_ms": 1796084100000,
+  "slot_utc": "2026-12-01T00:15:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796084400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035745,
+  "slot_ms": 1796084400000,
+  "slot_utc": "2026-12-01T00:20:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796084700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035746,
+  "slot_ms": 1796084700000,
+  "slot_utc": "2026-12-01T00:25:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796085000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035747,
+  "slot_ms": 1796085000000,
+  "slot_utc": "2026-12-01T00:30:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796085300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035748,
+  "slot_ms": 1796085300000,
+  "slot_utc": "2026-12-01T00:35:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796085600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035749,
+  "slot_ms": 1796085600000,
+  "slot_utc": "2026-12-01T00:40:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796085900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035750,
+  "slot_ms": 1796085900000,
+  "slot_utc": "2026-12-01T00:45:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796086200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035751,
+  "slot_ms": 1796086200000,
+  "slot_utc": "2026-12-01T00:50:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796086500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035752,
+  "slot_ms": 1796086500000,
+  "slot_utc": "2026-12-01T00:55:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796086800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035753,
+  "slot_ms": 1796086800000,
+  "slot_utc": "2026-12-01T01:00:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796087100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035753,
+  "slot_ms": 1796087100000,
+  "slot_utc": "2026-12-01T01:05:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796087400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035754,
+  "slot_ms": 1796087400000,
+  "slot_utc": "2026-12-01T01:10:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796087700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035755,
+  "slot_ms": 1796087700000,
+  "slot_utc": "2026-12-01T01:15:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796088000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035756,
+  "slot_ms": 1796088000000,
+  "slot_utc": "2026-12-01T01:20:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796088300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035757,
+  "slot_ms": 1796088300000,
+  "slot_utc": "2026-12-01T01:25:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796088600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035758,
+  "slot_ms": 1796088600000,
+  "slot_utc": "2026-12-01T01:30:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796088900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035759,
+  "slot_ms": 1796088900000,
+  "slot_utc": "2026-12-01T01:35:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796089200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035760,
+  "slot_ms": 1796089200000,
+  "slot_utc": "2026-12-01T01:40:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796089500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035761,
+  "slot_ms": 1796089500000,
+  "slot_utc": "2026-12-01T01:45:00.000Z"
+ },
+ {
+  "experiment": "G2_5min",
+  "gap_id": "G2_5min:1796089800000",
+  "reason": "slot start missed by > 2 min (scheduler not running)",
+  "recorded_ms": 1796090035762,
+  "slot_ms": 1796089800000,
+  "slot_utc": "2026-12-01T01:50:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796040600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035764,
+  "slot_ms": 1796040600000,
+  "slot_utc": "2026-11-30T12:10:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796041200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035765,
+  "slot_ms": 1796041200000,
+  "slot_utc": "2026-11-30T12:20:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796041800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035766,
+  "slot_ms": 1796041800000,
+  "slot_utc": "2026-11-30T12:30:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796042400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035767,
+  "slot_ms": 1796042400000,
+  "slot_utc": "2026-11-30T12:40:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796043000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035768,
+  "slot_ms": 1796043000000,
+  "slot_utc": "2026-11-30T12:50:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796043600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035769,
+  "slot_ms": 1796043600000,
+  "slot_utc": "2026-11-30T13:00:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796044200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035770,
+  "slot_ms": 1796044200000,
+  "slot_utc": "2026-11-30T13:10:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796044800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035771,
+  "slot_ms": 1796044800000,
+  "slot_utc": "2026-11-30T13:20:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796045400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035772,
+  "slot_ms": 1796045400000,
+  "slot_utc": "2026-11-30T13:30:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796046000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035773,
+  "slot_ms": 1796046000000,
+  "slot_utc": "2026-11-30T13:40:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796046600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035774,
+  "slot_ms": 1796046600000,
+  "slot_utc": "2026-11-30T13:50:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796047200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035775,
+  "slot_ms": 1796047200000,
+  "slot_utc": "2026-11-30T14:00:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796047800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035776,
+  "slot_ms": 1796047800000,
+  "slot_utc": "2026-11-30T14:10:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796048400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035777,
+  "slot_ms": 1796048400000,
+  "slot_utc": "2026-11-30T14:20:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796049000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035778,
+  "slot_ms": 1796049000000,
+  "slot_utc": "2026-11-30T14:30:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796049600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035779,
+  "slot_ms": 1796049600000,
+  "slot_utc": "2026-11-30T14:40:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796050200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035780,
+  "slot_ms": 1796050200000,
+  "slot_utc": "2026-11-30T14:50:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796050800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035781,
+  "slot_ms": 1796050800000,
+  "slot_utc": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796051400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035782,
+  "slot_ms": 1796051400000,
+  "slot_utc": "2026-11-30T15:10:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796052000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035783,
+  "slot_ms": 1796052000000,
+  "slot_utc": "2026-11-30T15:20:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796052600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035784,
+  "slot_ms": 1796052600000,
+  "slot_utc": "2026-11-30T15:30:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796053200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035785,
+  "slot_ms": 1796053200000,
+  "slot_utc": "2026-11-30T15:40:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796053800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035786,
+  "slot_ms": 1796053800000,
+  "slot_utc": "2026-11-30T15:50:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796054400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035787,
+  "slot_ms": 1796054400000,
+  "slot_utc": "2026-11-30T16:00:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796055000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035788,
+  "slot_ms": 1796055000000,
+  "slot_utc": "2026-11-30T16:10:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796055600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035789,
+  "slot_ms": 1796055600000,
+  "slot_utc": "2026-11-30T16:20:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796056200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035790,
+  "slot_ms": 1796056200000,
+  "slot_utc": "2026-11-30T16:30:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796056800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035791,
+  "slot_ms": 1796056800000,
+  "slot_utc": "2026-11-30T16:40:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796057400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035792,
+  "slot_ms": 1796057400000,
+  "slot_utc": "2026-11-30T16:50:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796058000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035793,
+  "slot_ms": 1796058000000,
+  "slot_utc": "2026-11-30T17:00:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796058600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035794,
+  "slot_ms": 1796058600000,
+  "slot_utc": "2026-11-30T17:10:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796059200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035795,
+  "slot_ms": 1796059200000,
+  "slot_utc": "2026-11-30T17:20:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796059800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035796,
+  "slot_ms": 1796059800000,
+  "slot_utc": "2026-11-30T17:30:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796060400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035797,
+  "slot_ms": 1796060400000,
+  "slot_utc": "2026-11-30T17:40:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796061000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035798,
+  "slot_ms": 1796061000000,
+  "slot_utc": "2026-11-30T17:50:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796061600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035799,
+  "slot_ms": 1796061600000,
+  "slot_utc": "2026-11-30T18:00:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796062200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035800,
+  "slot_ms": 1796062200000,
+  "slot_utc": "2026-11-30T18:10:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796062800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035801,
+  "slot_ms": 1796062800000,
+  "slot_utc": "2026-11-30T18:20:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796063400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035802,
+  "slot_ms": 1796063400000,
+  "slot_utc": "2026-11-30T18:30:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796064000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035803,
+  "slot_ms": 1796064000000,
+  "slot_utc": "2026-11-30T18:40:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796064600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035804,
+  "slot_ms": 1796064600000,
+  "slot_utc": "2026-11-30T18:50:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796065200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035806,
+  "slot_ms": 1796065200000,
+  "slot_utc": "2026-11-30T19:00:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796065800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035807,
+  "slot_ms": 1796065800000,
+  "slot_utc": "2026-11-30T19:10:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796066400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035808,
+  "slot_ms": 1796066400000,
+  "slot_utc": "2026-11-30T19:20:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796067000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035809,
+  "slot_ms": 1796067000000,
+  "slot_utc": "2026-11-30T19:30:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796067600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035812,
+  "slot_ms": 1796067600000,
+  "slot_utc": "2026-11-30T19:40:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796068200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035813,
+  "slot_ms": 1796068200000,
+  "slot_utc": "2026-11-30T19:50:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796068800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035814,
+  "slot_ms": 1796068800000,
+  "slot_utc": "2026-11-30T20:00:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796069400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035815,
+  "slot_ms": 1796069400000,
+  "slot_utc": "2026-11-30T20:10:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796070000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035816,
+  "slot_ms": 1796070000000,
+  "slot_utc": "2026-11-30T20:20:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796070600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035817,
+  "slot_ms": 1796070600000,
+  "slot_utc": "2026-11-30T20:30:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796071200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035818,
+  "slot_ms": 1796071200000,
+  "slot_utc": "2026-11-30T20:40:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796071800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035819,
+  "slot_ms": 1796071800000,
+  "slot_utc": "2026-11-30T20:50:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796072400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035820,
+  "slot_ms": 1796072400000,
+  "slot_utc": "2026-11-30T21:00:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796073000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035821,
+  "slot_ms": 1796073000000,
+  "slot_utc": "2026-11-30T21:10:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796073600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035822,
+  "slot_ms": 1796073600000,
+  "slot_utc": "2026-11-30T21:20:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796074200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035823,
+  "slot_ms": 1796074200000,
+  "slot_utc": "2026-11-30T21:30:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796074800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035824,
+  "slot_ms": 1796074800000,
+  "slot_utc": "2026-11-30T21:40:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796075400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035825,
+  "slot_ms": 1796075400000,
+  "slot_utc": "2026-11-30T21:50:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796076000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035826,
+  "slot_ms": 1796076000000,
+  "slot_utc": "2026-11-30T22:00:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796076600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035828,
+  "slot_ms": 1796076600000,
+  "slot_utc": "2026-11-30T22:10:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796077200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035829,
+  "slot_ms": 1796077200000,
+  "slot_utc": "2026-11-30T22:20:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796077800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035829,
+  "slot_ms": 1796077800000,
+  "slot_utc": "2026-11-30T22:30:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796078400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035830,
+  "slot_ms": 1796078400000,
+  "slot_utc": "2026-11-30T22:40:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796079000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035831,
+  "slot_ms": 1796079000000,
+  "slot_utc": "2026-11-30T22:50:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796079600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035832,
+  "slot_ms": 1796079600000,
+  "slot_utc": "2026-11-30T23:00:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796080200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035833,
+  "slot_ms": 1796080200000,
+  "slot_utc": "2026-11-30T23:10:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796080800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035834,
+  "slot_ms": 1796080800000,
+  "slot_utc": "2026-11-30T23:20:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796081400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035835,
+  "slot_ms": 1796081400000,
+  "slot_utc": "2026-11-30T23:30:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796082000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035836,
+  "slot_ms": 1796082000000,
+  "slot_utc": "2026-11-30T23:40:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796082600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035837,
+  "slot_ms": 1796082600000,
+  "slot_utc": "2026-11-30T23:50:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796083200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035838,
+  "slot_ms": 1796083200000,
+  "slot_utc": "2026-12-01T00:00:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796083800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035839,
+  "slot_ms": 1796083800000,
+  "slot_utc": "2026-12-01T00:10:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796084400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035840,
+  "slot_ms": 1796084400000,
+  "slot_utc": "2026-12-01T00:20:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796085000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035841,
+  "slot_ms": 1796085000000,
+  "slot_utc": "2026-12-01T00:30:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796085600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035842,
+  "slot_ms": 1796085600000,
+  "slot_utc": "2026-12-01T00:40:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796086200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035843,
+  "slot_ms": 1796086200000,
+  "slot_utc": "2026-12-01T00:50:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796086800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035844,
+  "slot_ms": 1796086800000,
+  "slot_utc": "2026-12-01T01:00:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796087400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035845,
+  "slot_ms": 1796087400000,
+  "slot_utc": "2026-12-01T01:10:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796088000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035847,
+  "slot_ms": 1796088000000,
+  "slot_utc": "2026-12-01T01:20:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796088600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035847,
+  "slot_ms": 1796088600000,
+  "slot_utc": "2026-12-01T01:30:00.000Z"
+ },
+ {
+  "experiment": "G2_10min",
+  "gap_id": "G2_10min:1796089200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035848,
+  "slot_ms": 1796089200000,
+  "slot_utc": "2026-12-01T01:40:00.000Z"
+ },
+ {
+  "experiment": "G2_60min",
+  "gap_id": "G2_60min:1796043600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035850,
+  "slot_ms": 1796043600000,
+  "slot_utc": "2026-11-30T13:00:00.000Z"
+ },
+ {
+  "experiment": "G2_60min",
+  "gap_id": "G2_60min:1796047200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035850,
+  "slot_ms": 1796047200000,
+  "slot_utc": "2026-11-30T14:00:00.000Z"
+ },
+ {
+  "experiment": "G2_60min",
+  "gap_id": "G2_60min:1796050800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035851,
+  "slot_ms": 1796050800000,
+  "slot_utc": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "experiment": "G2_60min",
+  "gap_id": "G2_60min:1796054400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035852,
+  "slot_ms": 1796054400000,
+  "slot_utc": "2026-11-30T16:00:00.000Z"
+ },
+ {
+  "experiment": "G2_60min",
+  "gap_id": "G2_60min:1796058000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035853,
+  "slot_ms": 1796058000000,
+  "slot_utc": "2026-11-30T17:00:00.000Z"
+ },
+ {
+  "experiment": "G2_60min",
+  "gap_id": "G2_60min:1796061600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035854,
+  "slot_ms": 1796061600000,
+  "slot_utc": "2026-11-30T18:00:00.000Z"
+ },
+ {
+  "experiment": "G2_60min",
+  "gap_id": "G2_60min:1796065200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035855,
+  "slot_ms": 1796065200000,
+  "slot_utc": "2026-11-30T19:00:00.000Z"
+ },
+ {
+  "experiment": "G2_60min",
+  "gap_id": "G2_60min:1796068800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035856,
+  "slot_ms": 1796068800000,
+  "slot_utc": "2026-11-30T20:00:00.000Z"
+ },
+ {
+  "experiment": "G2_60min",
+  "gap_id": "G2_60min:1796072400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035857,
+  "slot_ms": 1796072400000,
+  "slot_utc": "2026-11-30T21:00:00.000Z"
+ },
+ {
+  "experiment": "G2_60min",
+  "gap_id": "G2_60min:1796076000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035859,
+  "slot_ms": 1796076000000,
+  "slot_utc": "2026-11-30T22:00:00.000Z"
+ },
+ {
+  "experiment": "G2_60min",
+  "gap_id": "G2_60min:1796079600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035860,
+  "slot_ms": 1796079600000,
+  "slot_utc": "2026-11-30T23:00:00.000Z"
+ },
+ {
+  "experiment": "G2_60min",
+  "gap_id": "G2_60min:1796083200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035861,
+  "slot_ms": 1796083200000,
+  "slot_utc": "2026-12-01T00:00:00.000Z"
+ },
+ {
+  "experiment": "G2_60min",
+  "gap_id": "G2_60min:1796086800000",
+  "reason": "slot start missed by > 20 min (scheduler not running)",
+  "recorded_ms": 1796090035862,
+  "slot_ms": 1796086800000,
+  "slot_utc": "2026-12-01T01:00:00.000Z"
+ },
+ {
+  "experiment": "G2_240min",
+  "gap_id": "G2_240min:1796054400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035863,
+  "slot_ms": 1796054400000,
+  "slot_utc": "2026-11-30T16:00:00.000Z"
+ },
+ {
+  "experiment": "G2_240min",
+  "gap_id": "G2_240min:1796068800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035864,
+  "slot_ms": 1796068800000,
+  "slot_utc": "2026-11-30T20:00:00.000Z"
+ },
+ {
+  "experiment": "G2_240min",
+  "gap_id": "G2_240min:1796083200000",
+  "reason": "slot start missed by > 60 min (scheduler not running)",
+  "recorded_ms": 1796090035865,
+  "slot_ms": 1796083200000,
+  "slot_utc": "2026-12-01T00:00:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796040600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035866,
+  "slot_ms": 1796040600000,
+  "slot_utc": "2026-11-30T12:10:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796041200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035867,
+  "slot_ms": 1796041200000,
+  "slot_utc": "2026-11-30T12:20:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796041800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035868,
+  "slot_ms": 1796041800000,
+  "slot_utc": "2026-11-30T12:30:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796042400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035869,
+  "slot_ms": 1796042400000,
+  "slot_utc": "2026-11-30T12:40:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796043000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035870,
+  "slot_ms": 1796043000000,
+  "slot_utc": "2026-11-30T12:50:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796043600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035871,
+  "slot_ms": 1796043600000,
+  "slot_utc": "2026-11-30T13:00:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796044200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035872,
+  "slot_ms": 1796044200000,
+  "slot_utc": "2026-11-30T13:10:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796044800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035873,
+  "slot_ms": 1796044800000,
+  "slot_utc": "2026-11-30T13:20:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796045400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035874,
+  "slot_ms": 1796045400000,
+  "slot_utc": "2026-11-30T13:30:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796046000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035875,
+  "slot_ms": 1796046000000,
+  "slot_utc": "2026-11-30T13:40:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796046600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035876,
+  "slot_ms": 1796046600000,
+  "slot_utc": "2026-11-30T13:50:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796047200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035877,
+  "slot_ms": 1796047200000,
+  "slot_utc": "2026-11-30T14:00:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796047800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035878,
+  "slot_ms": 1796047800000,
+  "slot_utc": "2026-11-30T14:10:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796048400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035879,
+  "slot_ms": 1796048400000,
+  "slot_utc": "2026-11-30T14:20:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796049000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035880,
+  "slot_ms": 1796049000000,
+  "slot_utc": "2026-11-30T14:30:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796049600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035881,
+  "slot_ms": 1796049600000,
+  "slot_utc": "2026-11-30T14:40:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796050200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035882,
+  "slot_ms": 1796050200000,
+  "slot_utc": "2026-11-30T14:50:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796050800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035883,
+  "slot_ms": 1796050800000,
+  "slot_utc": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796051400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035884,
+  "slot_ms": 1796051400000,
+  "slot_utc": "2026-11-30T15:10:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796052000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035885,
+  "slot_ms": 1796052000000,
+  "slot_utc": "2026-11-30T15:20:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796052600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035886,
+  "slot_ms": 1796052600000,
+  "slot_utc": "2026-11-30T15:30:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796053200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035887,
+  "slot_ms": 1796053200000,
+  "slot_utc": "2026-11-30T15:40:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796053800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035888,
+  "slot_ms": 1796053800000,
+  "slot_utc": "2026-11-30T15:50:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796054400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035889,
+  "slot_ms": 1796054400000,
+  "slot_utc": "2026-11-30T16:00:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796055000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035890,
+  "slot_ms": 1796055000000,
+  "slot_utc": "2026-11-30T16:10:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796055600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035891,
+  "slot_ms": 1796055600000,
+  "slot_utc": "2026-11-30T16:20:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796056200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035892,
+  "slot_ms": 1796056200000,
+  "slot_utc": "2026-11-30T16:30:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796056800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035893,
+  "slot_ms": 1796056800000,
+  "slot_utc": "2026-11-30T16:40:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796057400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035894,
+  "slot_ms": 1796057400000,
+  "slot_utc": "2026-11-30T16:50:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796058000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035895,
+  "slot_ms": 1796058000000,
+  "slot_utc": "2026-11-30T17:00:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796058600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035896,
+  "slot_ms": 1796058600000,
+  "slot_utc": "2026-11-30T17:10:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796059200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035897,
+  "slot_ms": 1796059200000,
+  "slot_utc": "2026-11-30T17:20:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796059800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035898,
+  "slot_ms": 1796059800000,
+  "slot_utc": "2026-11-30T17:30:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796060400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035899,
+  "slot_ms": 1796060400000,
+  "slot_utc": "2026-11-30T17:40:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796061000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035900,
+  "slot_ms": 1796061000000,
+  "slot_utc": "2026-11-30T17:50:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796061600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035901,
+  "slot_ms": 1796061600000,
+  "slot_utc": "2026-11-30T18:00:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796062200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035902,
+  "slot_ms": 1796062200000,
+  "slot_utc": "2026-11-30T18:10:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796062800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035903,
+  "slot_ms": 1796062800000,
+  "slot_utc": "2026-11-30T18:20:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796063400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035904,
+  "slot_ms": 1796063400000,
+  "slot_utc": "2026-11-30T18:30:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796064000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035905,
+  "slot_ms": 1796064000000,
+  "slot_utc": "2026-11-30T18:40:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796064600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035907,
+  "slot_ms": 1796064600000,
+  "slot_utc": "2026-11-30T18:50:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796065200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035908,
+  "slot_ms": 1796065200000,
+  "slot_utc": "2026-11-30T19:00:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796065800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035909,
+  "slot_ms": 1796065800000,
+  "slot_utc": "2026-11-30T19:10:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796066400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035911,
+  "slot_ms": 1796066400000,
+  "slot_utc": "2026-11-30T19:20:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796067000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035912,
+  "slot_ms": 1796067000000,
+  "slot_utc": "2026-11-30T19:30:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796067600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035913,
+  "slot_ms": 1796067600000,
+  "slot_utc": "2026-11-30T19:40:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796068200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035914,
+  "slot_ms": 1796068200000,
+  "slot_utc": "2026-11-30T19:50:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796068800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035915,
+  "slot_ms": 1796068800000,
+  "slot_utc": "2026-11-30T20:00:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796069400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035917,
+  "slot_ms": 1796069400000,
+  "slot_utc": "2026-11-30T20:10:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796070000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035918,
+  "slot_ms": 1796070000000,
+  "slot_utc": "2026-11-30T20:20:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796070600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035919,
+  "slot_ms": 1796070600000,
+  "slot_utc": "2026-11-30T20:30:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796071200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035920,
+  "slot_ms": 1796071200000,
+  "slot_utc": "2026-11-30T20:40:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796071800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035922,
+  "slot_ms": 1796071800000,
+  "slot_utc": "2026-11-30T20:50:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796072400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035923,
+  "slot_ms": 1796072400000,
+  "slot_utc": "2026-11-30T21:00:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796073000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035924,
+  "slot_ms": 1796073000000,
+  "slot_utc": "2026-11-30T21:10:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796073600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035925,
+  "slot_ms": 1796073600000,
+  "slot_utc": "2026-11-30T21:20:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796074200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035927,
+  "slot_ms": 1796074200000,
+  "slot_utc": "2026-11-30T21:30:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796074800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035928,
+  "slot_ms": 1796074800000,
+  "slot_utc": "2026-11-30T21:40:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796075400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035929,
+  "slot_ms": 1796075400000,
+  "slot_utc": "2026-11-30T21:50:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796076000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035931,
+  "slot_ms": 1796076000000,
+  "slot_utc": "2026-11-30T22:00:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796076600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035932,
+  "slot_ms": 1796076600000,
+  "slot_utc": "2026-11-30T22:10:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796077200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035933,
+  "slot_ms": 1796077200000,
+  "slot_utc": "2026-11-30T22:20:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796077800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035934,
+  "slot_ms": 1796077800000,
+  "slot_utc": "2026-11-30T22:30:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796078400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035937,
+  "slot_ms": 1796078400000,
+  "slot_utc": "2026-11-30T22:40:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796079000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035939,
+  "slot_ms": 1796079000000,
+  "slot_utc": "2026-11-30T22:50:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796079600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035940,
+  "slot_ms": 1796079600000,
+  "slot_utc": "2026-11-30T23:00:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796080200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035941,
+  "slot_ms": 1796080200000,
+  "slot_utc": "2026-11-30T23:10:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796080800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035942,
+  "slot_ms": 1796080800000,
+  "slot_utc": "2026-11-30T23:20:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796081400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035943,
+  "slot_ms": 1796081400000,
+  "slot_utc": "2026-11-30T23:30:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796082000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035945,
+  "slot_ms": 1796082000000,
+  "slot_utc": "2026-11-30T23:40:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796082600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035946,
+  "slot_ms": 1796082600000,
+  "slot_utc": "2026-11-30T23:50:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796083200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035947,
+  "slot_ms": 1796083200000,
+  "slot_utc": "2026-12-01T00:00:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796083800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035948,
+  "slot_ms": 1796083800000,
+  "slot_utc": "2026-12-01T00:10:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796084400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035949,
+  "slot_ms": 1796084400000,
+  "slot_utc": "2026-12-01T00:20:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796085000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035950,
+  "slot_ms": 1796085000000,
+  "slot_utc": "2026-12-01T00:30:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796085600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035951,
+  "slot_ms": 1796085600000,
+  "slot_utc": "2026-12-01T00:40:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796086200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035953,
+  "slot_ms": 1796086200000,
+  "slot_utc": "2026-12-01T00:50:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796086800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035954,
+  "slot_ms": 1796086800000,
+  "slot_utc": "2026-12-01T01:00:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796087400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035955,
+  "slot_ms": 1796087400000,
+  "slot_utc": "2026-12-01T01:10:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796088000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035956,
+  "slot_ms": 1796088000000,
+  "slot_utc": "2026-12-01T01:20:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796088600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035958,
+  "slot_ms": 1796088600000,
+  "slot_utc": "2026-12-01T01:30:00.000Z"
+ },
+ {
+  "experiment": "A_10min",
+  "gap_id": "A_10min:1796089200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035959,
+  "slot_ms": 1796089200000,
+  "slot_utc": "2026-12-01T01:40:00.000Z"
+ },
+ {
+  "experiment": "B_60min",
+  "gap_id": "B_60min:1796043600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035960,
+  "slot_ms": 1796043600000,
+  "slot_utc": "2026-11-30T13:00:00.000Z"
+ },
+ {
+  "experiment": "B_60min",
+  "gap_id": "B_60min:1796047200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035961,
+  "slot_ms": 1796047200000,
+  "slot_utc": "2026-11-30T14:00:00.000Z"
+ },
+ {
+  "experiment": "B_60min",
+  "gap_id": "B_60min:1796050800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035962,
+  "slot_ms": 1796050800000,
+  "slot_utc": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "experiment": "B_60min",
+  "gap_id": "B_60min:1796054400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035963,
+  "slot_ms": 1796054400000,
+  "slot_utc": "2026-11-30T16:00:00.000Z"
+ },
+ {
+  "experiment": "B_60min",
+  "gap_id": "B_60min:1796058000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035964,
+  "slot_ms": 1796058000000,
+  "slot_utc": "2026-11-30T17:00:00.000Z"
+ },
+ {
+  "experiment": "B_60min",
+  "gap_id": "B_60min:1796061600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035966,
+  "slot_ms": 1796061600000,
+  "slot_utc": "2026-11-30T18:00:00.000Z"
+ },
+ {
+  "experiment": "B_60min",
+  "gap_id": "B_60min:1796065200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035967,
+  "slot_ms": 1796065200000,
+  "slot_utc": "2026-11-30T19:00:00.000Z"
+ },
+ {
+  "experiment": "B_60min",
+  "gap_id": "B_60min:1796068800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035968,
+  "slot_ms": 1796068800000,
+  "slot_utc": "2026-11-30T20:00:00.000Z"
+ },
+ {
+  "experiment": "B_60min",
+  "gap_id": "B_60min:1796072400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035970,
+  "slot_ms": 1796072400000,
+  "slot_utc": "2026-11-30T21:00:00.000Z"
+ },
+ {
+  "experiment": "B_60min",
+  "gap_id": "B_60min:1796076000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035971,
+  "slot_ms": 1796076000000,
+  "slot_utc": "2026-11-30T22:00:00.000Z"
+ },
+ {
+  "experiment": "B_60min",
+  "gap_id": "B_60min:1796079600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035972,
+  "slot_ms": 1796079600000,
+  "slot_utc": "2026-11-30T23:00:00.000Z"
+ },
+ {
+  "experiment": "B_60min",
+  "gap_id": "B_60min:1796083200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035973,
+  "slot_ms": 1796083200000,
+  "slot_utc": "2026-12-01T00:00:00.000Z"
+ },
+ {
+  "experiment": "B_60min",
+  "gap_id": "B_60min:1796086800000",
+  "reason": "slot start missed by > 20 min (scheduler not running)",
+  "recorded_ms": 1796090035974,
+  "slot_ms": 1796086800000,
+  "slot_utc": "2026-12-01T01:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796040900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035975,
+  "slot_ms": 1796040900000,
+  "slot_utc": "2026-11-30T12:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796041800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035976,
+  "slot_ms": 1796041800000,
+  "slot_utc": "2026-11-30T12:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796042700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035977,
+  "slot_ms": 1796042700000,
+  "slot_utc": "2026-11-30T12:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796043600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035979,
+  "slot_ms": 1796043600000,
+  "slot_utc": "2026-11-30T13:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796044500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035980,
+  "slot_ms": 1796044500000,
+  "slot_utc": "2026-11-30T13:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796045400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035981,
+  "slot_ms": 1796045400000,
+  "slot_utc": "2026-11-30T13:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796046300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035982,
+  "slot_ms": 1796046300000,
+  "slot_utc": "2026-11-30T13:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796047200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035983,
+  "slot_ms": 1796047200000,
+  "slot_utc": "2026-11-30T14:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796048100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035984,
+  "slot_ms": 1796048100000,
+  "slot_utc": "2026-11-30T14:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796049000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035985,
+  "slot_ms": 1796049000000,
+  "slot_utc": "2026-11-30T14:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796049900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035987,
+  "slot_ms": 1796049900000,
+  "slot_utc": "2026-11-30T14:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796050800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035989,
+  "slot_ms": 1796050800000,
+  "slot_utc": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796051700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035990,
+  "slot_ms": 1796051700000,
+  "slot_utc": "2026-11-30T15:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796052600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035991,
+  "slot_ms": 1796052600000,
+  "slot_utc": "2026-11-30T15:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796053500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035992,
+  "slot_ms": 1796053500000,
+  "slot_utc": "2026-11-30T15:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796054400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035993,
+  "slot_ms": 1796054400000,
+  "slot_utc": "2026-11-30T16:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796055300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035994,
+  "slot_ms": 1796055300000,
+  "slot_utc": "2026-11-30T16:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796056200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035995,
+  "slot_ms": 1796056200000,
+  "slot_utc": "2026-11-30T16:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796057100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035996,
+  "slot_ms": 1796057100000,
+  "slot_utc": "2026-11-30T16:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796058000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035997,
+  "slot_ms": 1796058000000,
+  "slot_utc": "2026-11-30T17:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796058900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090035999,
+  "slot_ms": 1796058900000,
+  "slot_utc": "2026-11-30T17:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796059800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036000,
+  "slot_ms": 1796059800000,
+  "slot_utc": "2026-11-30T17:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796060700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036001,
+  "slot_ms": 1796060700000,
+  "slot_utc": "2026-11-30T17:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796061600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036002,
+  "slot_ms": 1796061600000,
+  "slot_utc": "2026-11-30T18:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796062500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036003,
+  "slot_ms": 1796062500000,
+  "slot_utc": "2026-11-30T18:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796063400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036004,
+  "slot_ms": 1796063400000,
+  "slot_utc": "2026-11-30T18:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796064300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036005,
+  "slot_ms": 1796064300000,
+  "slot_utc": "2026-11-30T18:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796065200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036006,
+  "slot_ms": 1796065200000,
+  "slot_utc": "2026-11-30T19:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796066100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036007,
+  "slot_ms": 1796066100000,
+  "slot_utc": "2026-11-30T19:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796067000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036008,
+  "slot_ms": 1796067000000,
+  "slot_utc": "2026-11-30T19:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796067900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036009,
+  "slot_ms": 1796067900000,
+  "slot_utc": "2026-11-30T19:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796068800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036011,
+  "slot_ms": 1796068800000,
+  "slot_utc": "2026-11-30T20:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796069700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036012,
+  "slot_ms": 1796069700000,
+  "slot_utc": "2026-11-30T20:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796070600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036013,
+  "slot_ms": 1796070600000,
+  "slot_utc": "2026-11-30T20:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796071500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036014,
+  "slot_ms": 1796071500000,
+  "slot_utc": "2026-11-30T20:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796072400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036015,
+  "slot_ms": 1796072400000,
+  "slot_utc": "2026-11-30T21:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796073300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036016,
+  "slot_ms": 1796073300000,
+  "slot_utc": "2026-11-30T21:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796074200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036017,
+  "slot_ms": 1796074200000,
+  "slot_utc": "2026-11-30T21:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796075100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036018,
+  "slot_ms": 1796075100000,
+  "slot_utc": "2026-11-30T21:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796076000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036020,
+  "slot_ms": 1796076000000,
+  "slot_utc": "2026-11-30T22:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796076900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036021,
+  "slot_ms": 1796076900000,
+  "slot_utc": "2026-11-30T22:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796077800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036022,
+  "slot_ms": 1796077800000,
+  "slot_utc": "2026-11-30T22:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796078700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036023,
+  "slot_ms": 1796078700000,
+  "slot_utc": "2026-11-30T22:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796079600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036024,
+  "slot_ms": 1796079600000,
+  "slot_utc": "2026-11-30T23:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796080500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036025,
+  "slot_ms": 1796080500000,
+  "slot_utc": "2026-11-30T23:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796081400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036026,
+  "slot_ms": 1796081400000,
+  "slot_utc": "2026-11-30T23:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796082300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036027,
+  "slot_ms": 1796082300000,
+  "slot_utc": "2026-11-30T23:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796083200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036029,
+  "slot_ms": 1796083200000,
+  "slot_utc": "2026-12-01T00:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796084100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036030,
+  "slot_ms": 1796084100000,
+  "slot_utc": "2026-12-01T00:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796085000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036031,
+  "slot_ms": 1796085000000,
+  "slot_utc": "2026-12-01T00:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796085900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036032,
+  "slot_ms": 1796085900000,
+  "slot_utc": "2026-12-01T00:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796086800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036033,
+  "slot_ms": 1796086800000,
+  "slot_utc": "2026-12-01T01:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796087700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036034,
+  "slot_ms": 1796087700000,
+  "slot_utc": "2026-12-01T01:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796088600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036035,
+  "slot_ms": 1796088600000,
+  "slot_utc": "2026-12-01T01:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_without",
+  "gap_id": "KX_BTC_without:1796089500000",
+  "reason": "slot start missed by > 5 min (scheduler not running)",
+  "recorded_ms": 1796090036036,
+  "slot_ms": 1796089500000,
+  "slot_utc": "2026-12-01T01:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796040900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036038,
+  "slot_ms": 1796040900000,
+  "slot_utc": "2026-11-30T12:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796041800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036039,
+  "slot_ms": 1796041800000,
+  "slot_utc": "2026-11-30T12:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796042700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036040,
+  "slot_ms": 1796042700000,
+  "slot_utc": "2026-11-30T12:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796043600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036042,
+  "slot_ms": 1796043600000,
+  "slot_utc": "2026-11-30T13:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796044500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036043,
+  "slot_ms": 1796044500000,
+  "slot_utc": "2026-11-30T13:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796045400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036045,
+  "slot_ms": 1796045400000,
+  "slot_utc": "2026-11-30T13:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796046300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036047,
+  "slot_ms": 1796046300000,
+  "slot_utc": "2026-11-30T13:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796047200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036048,
+  "slot_ms": 1796047200000,
+  "slot_utc": "2026-11-30T14:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796048100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036050,
+  "slot_ms": 1796048100000,
+  "slot_utc": "2026-11-30T14:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796049000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036051,
+  "slot_ms": 1796049000000,
+  "slot_utc": "2026-11-30T14:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796049900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036053,
+  "slot_ms": 1796049900000,
+  "slot_utc": "2026-11-30T14:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796050800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036054,
+  "slot_ms": 1796050800000,
+  "slot_utc": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796051700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036056,
+  "slot_ms": 1796051700000,
+  "slot_utc": "2026-11-30T15:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796052600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036057,
+  "slot_ms": 1796052600000,
+  "slot_utc": "2026-11-30T15:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796053500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036059,
+  "slot_ms": 1796053500000,
+  "slot_utc": "2026-11-30T15:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796054400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036060,
+  "slot_ms": 1796054400000,
+  "slot_utc": "2026-11-30T16:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796055300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036061,
+  "slot_ms": 1796055300000,
+  "slot_utc": "2026-11-30T16:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796056200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036065,
+  "slot_ms": 1796056200000,
+  "slot_utc": "2026-11-30T16:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796057100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036066,
+  "slot_ms": 1796057100000,
+  "slot_utc": "2026-11-30T16:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796058000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036067,
+  "slot_ms": 1796058000000,
+  "slot_utc": "2026-11-30T17:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796058900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036068,
+  "slot_ms": 1796058900000,
+  "slot_utc": "2026-11-30T17:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796059800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036069,
+  "slot_ms": 1796059800000,
+  "slot_utc": "2026-11-30T17:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796060700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036071,
+  "slot_ms": 1796060700000,
+  "slot_utc": "2026-11-30T17:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796061600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036072,
+  "slot_ms": 1796061600000,
+  "slot_utc": "2026-11-30T18:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796062500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036073,
+  "slot_ms": 1796062500000,
+  "slot_utc": "2026-11-30T18:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796063400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036074,
+  "slot_ms": 1796063400000,
+  "slot_utc": "2026-11-30T18:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796064300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036075,
+  "slot_ms": 1796064300000,
+  "slot_utc": "2026-11-30T18:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796065200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036076,
+  "slot_ms": 1796065200000,
+  "slot_utc": "2026-11-30T19:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796066100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036077,
+  "slot_ms": 1796066100000,
+  "slot_utc": "2026-11-30T19:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796067000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036078,
+  "slot_ms": 1796067000000,
+  "slot_utc": "2026-11-30T19:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796067900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036079,
+  "slot_ms": 1796067900000,
+  "slot_utc": "2026-11-30T19:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796068800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036081,
+  "slot_ms": 1796068800000,
+  "slot_utc": "2026-11-30T20:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796069700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036082,
+  "slot_ms": 1796069700000,
+  "slot_utc": "2026-11-30T20:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796070600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036083,
+  "slot_ms": 1796070600000,
+  "slot_utc": "2026-11-30T20:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796071500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036084,
+  "slot_ms": 1796071500000,
+  "slot_utc": "2026-11-30T20:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796072400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036085,
+  "slot_ms": 1796072400000,
+  "slot_utc": "2026-11-30T21:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796073300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036086,
+  "slot_ms": 1796073300000,
+  "slot_utc": "2026-11-30T21:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796074200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036087,
+  "slot_ms": 1796074200000,
+  "slot_utc": "2026-11-30T21:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796075100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036088,
+  "slot_ms": 1796075100000,
+  "slot_utc": "2026-11-30T21:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796076000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036089,
+  "slot_ms": 1796076000000,
+  "slot_utc": "2026-11-30T22:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796076900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036090,
+  "slot_ms": 1796076900000,
+  "slot_utc": "2026-11-30T22:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796077800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036091,
+  "slot_ms": 1796077800000,
+  "slot_utc": "2026-11-30T22:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796078700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036093,
+  "slot_ms": 1796078700000,
+  "slot_utc": "2026-11-30T22:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796079600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036094,
+  "slot_ms": 1796079600000,
+  "slot_utc": "2026-11-30T23:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796080500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036095,
+  "slot_ms": 1796080500000,
+  "slot_utc": "2026-11-30T23:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796081400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036096,
+  "slot_ms": 1796081400000,
+  "slot_utc": "2026-11-30T23:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796082300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036097,
+  "slot_ms": 1796082300000,
+  "slot_utc": "2026-11-30T23:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796083200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036098,
+  "slot_ms": 1796083200000,
+  "slot_utc": "2026-12-01T00:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796084100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036099,
+  "slot_ms": 1796084100000,
+  "slot_utc": "2026-12-01T00:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796085000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036100,
+  "slot_ms": 1796085000000,
+  "slot_utc": "2026-12-01T00:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796085900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036101,
+  "slot_ms": 1796085900000,
+  "slot_utc": "2026-12-01T00:45:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796086800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036102,
+  "slot_ms": 1796086800000,
+  "slot_utc": "2026-12-01T01:00:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796087700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036103,
+  "slot_ms": 1796087700000,
+  "slot_utc": "2026-12-01T01:15:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796088600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036104,
+  "slot_ms": 1796088600000,
+  "slot_utc": "2026-12-01T01:30:00.000Z"
+ },
+ {
+  "experiment": "KX_BTC_with",
+  "gap_id": "KX_BTC_with:1796089500000",
+  "reason": "slot start missed by > 5 min (scheduler not running)",
+  "recorded_ms": 1796090036106,
+  "slot_ms": 1796089500000,
+  "slot_utc": "2026-12-01T01:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796040900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036107,
+  "slot_ms": 1796040900000,
+  "slot_utc": "2026-11-30T12:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796041800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036108,
+  "slot_ms": 1796041800000,
+  "slot_utc": "2026-11-30T12:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796042700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036109,
+  "slot_ms": 1796042700000,
+  "slot_utc": "2026-11-30T12:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796043600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036110,
+  "slot_ms": 1796043600000,
+  "slot_utc": "2026-11-30T13:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796044500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036111,
+  "slot_ms": 1796044500000,
+  "slot_utc": "2026-11-30T13:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796045400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036112,
+  "slot_ms": 1796045400000,
+  "slot_utc": "2026-11-30T13:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796046300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036113,
+  "slot_ms": 1796046300000,
+  "slot_utc": "2026-11-30T13:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796047200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036114,
+  "slot_ms": 1796047200000,
+  "slot_utc": "2026-11-30T14:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796048100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036115,
+  "slot_ms": 1796048100000,
+  "slot_utc": "2026-11-30T14:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796049000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036116,
+  "slot_ms": 1796049000000,
+  "slot_utc": "2026-11-30T14:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796049900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036118,
+  "slot_ms": 1796049900000,
+  "slot_utc": "2026-11-30T14:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796050800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036119,
+  "slot_ms": 1796050800000,
+  "slot_utc": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796051700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036120,
+  "slot_ms": 1796051700000,
+  "slot_utc": "2026-11-30T15:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796052600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036121,
+  "slot_ms": 1796052600000,
+  "slot_utc": "2026-11-30T15:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796053500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036122,
+  "slot_ms": 1796053500000,
+  "slot_utc": "2026-11-30T15:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796054400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036123,
+  "slot_ms": 1796054400000,
+  "slot_utc": "2026-11-30T16:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796055300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036124,
+  "slot_ms": 1796055300000,
+  "slot_utc": "2026-11-30T16:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796056200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036126,
+  "slot_ms": 1796056200000,
+  "slot_utc": "2026-11-30T16:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796057100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036127,
+  "slot_ms": 1796057100000,
+  "slot_utc": "2026-11-30T16:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796058000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036128,
+  "slot_ms": 1796058000000,
+  "slot_utc": "2026-11-30T17:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796058900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036129,
+  "slot_ms": 1796058900000,
+  "slot_utc": "2026-11-30T17:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796059800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036130,
+  "slot_ms": 1796059800000,
+  "slot_utc": "2026-11-30T17:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796060700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036131,
+  "slot_ms": 1796060700000,
+  "slot_utc": "2026-11-30T17:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796061600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036132,
+  "slot_ms": 1796061600000,
+  "slot_utc": "2026-11-30T18:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796062500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036133,
+  "slot_ms": 1796062500000,
+  "slot_utc": "2026-11-30T18:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796063400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036134,
+  "slot_ms": 1796063400000,
+  "slot_utc": "2026-11-30T18:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796064300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036135,
+  "slot_ms": 1796064300000,
+  "slot_utc": "2026-11-30T18:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796065200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036136,
+  "slot_ms": 1796065200000,
+  "slot_utc": "2026-11-30T19:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796066100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036137,
+  "slot_ms": 1796066100000,
+  "slot_utc": "2026-11-30T19:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796067000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036139,
+  "slot_ms": 1796067000000,
+  "slot_utc": "2026-11-30T19:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796067900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036140,
+  "slot_ms": 1796067900000,
+  "slot_utc": "2026-11-30T19:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796068800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036141,
+  "slot_ms": 1796068800000,
+  "slot_utc": "2026-11-30T20:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796069700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036142,
+  "slot_ms": 1796069700000,
+  "slot_utc": "2026-11-30T20:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796070600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036143,
+  "slot_ms": 1796070600000,
+  "slot_utc": "2026-11-30T20:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796071500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036144,
+  "slot_ms": 1796071500000,
+  "slot_utc": "2026-11-30T20:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796072400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036145,
+  "slot_ms": 1796072400000,
+  "slot_utc": "2026-11-30T21:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796073300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036146,
+  "slot_ms": 1796073300000,
+  "slot_utc": "2026-11-30T21:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796074200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036147,
+  "slot_ms": 1796074200000,
+  "slot_utc": "2026-11-30T21:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796075100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036148,
+  "slot_ms": 1796075100000,
+  "slot_utc": "2026-11-30T21:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796076000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036150,
+  "slot_ms": 1796076000000,
+  "slot_utc": "2026-11-30T22:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796076900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036151,
+  "slot_ms": 1796076900000,
+  "slot_utc": "2026-11-30T22:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796077800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036152,
+  "slot_ms": 1796077800000,
+  "slot_utc": "2026-11-30T22:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796078700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036153,
+  "slot_ms": 1796078700000,
+  "slot_utc": "2026-11-30T22:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796079600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036154,
+  "slot_ms": 1796079600000,
+  "slot_utc": "2026-11-30T23:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796080500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036155,
+  "slot_ms": 1796080500000,
+  "slot_utc": "2026-11-30T23:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796081400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036156,
+  "slot_ms": 1796081400000,
+  "slot_utc": "2026-11-30T23:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796082300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036158,
+  "slot_ms": 1796082300000,
+  "slot_utc": "2026-11-30T23:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796083200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036159,
+  "slot_ms": 1796083200000,
+  "slot_utc": "2026-12-01T00:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796084100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036160,
+  "slot_ms": 1796084100000,
+  "slot_utc": "2026-12-01T00:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796085000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036161,
+  "slot_ms": 1796085000000,
+  "slot_utc": "2026-12-01T00:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796085900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036162,
+  "slot_ms": 1796085900000,
+  "slot_utc": "2026-12-01T00:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796086800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036163,
+  "slot_ms": 1796086800000,
+  "slot_utc": "2026-12-01T01:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796087700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036164,
+  "slot_ms": 1796087700000,
+  "slot_utc": "2026-12-01T01:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796088600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036165,
+  "slot_ms": 1796088600000,
+  "slot_utc": "2026-12-01T01:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_without",
+  "gap_id": "KX_ETH_without:1796089500000",
+  "reason": "slot start missed by > 5 min (scheduler not running)",
+  "recorded_ms": 1796090036166,
+  "slot_ms": 1796089500000,
+  "slot_utc": "2026-12-01T01:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796040900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036168,
+  "slot_ms": 1796040900000,
+  "slot_utc": "2026-11-30T12:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796041800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036169,
+  "slot_ms": 1796041800000,
+  "slot_utc": "2026-11-30T12:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796042700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036170,
+  "slot_ms": 1796042700000,
+  "slot_utc": "2026-11-30T12:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796043600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036171,
+  "slot_ms": 1796043600000,
+  "slot_utc": "2026-11-30T13:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796044500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036173,
+  "slot_ms": 1796044500000,
+  "slot_utc": "2026-11-30T13:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796045400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036174,
+  "slot_ms": 1796045400000,
+  "slot_utc": "2026-11-30T13:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796046300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036175,
+  "slot_ms": 1796046300000,
+  "slot_utc": "2026-11-30T13:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796047200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036176,
+  "slot_ms": 1796047200000,
+  "slot_utc": "2026-11-30T14:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796048100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036177,
+  "slot_ms": 1796048100000,
+  "slot_utc": "2026-11-30T14:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796049000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036178,
+  "slot_ms": 1796049000000,
+  "slot_utc": "2026-11-30T14:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796049900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036179,
+  "slot_ms": 1796049900000,
+  "slot_utc": "2026-11-30T14:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796050800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036180,
+  "slot_ms": 1796050800000,
+  "slot_utc": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796051700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036182,
+  "slot_ms": 1796051700000,
+  "slot_utc": "2026-11-30T15:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796052600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036183,
+  "slot_ms": 1796052600000,
+  "slot_utc": "2026-11-30T15:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796053500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036184,
+  "slot_ms": 1796053500000,
+  "slot_utc": "2026-11-30T15:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796054400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036185,
+  "slot_ms": 1796054400000,
+  "slot_utc": "2026-11-30T16:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796055300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036186,
+  "slot_ms": 1796055300000,
+  "slot_utc": "2026-11-30T16:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796056200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036189,
+  "slot_ms": 1796056200000,
+  "slot_utc": "2026-11-30T16:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796057100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036190,
+  "slot_ms": 1796057100000,
+  "slot_utc": "2026-11-30T16:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796058000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036191,
+  "slot_ms": 1796058000000,
+  "slot_utc": "2026-11-30T17:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796058900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036192,
+  "slot_ms": 1796058900000,
+  "slot_utc": "2026-11-30T17:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796059800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036193,
+  "slot_ms": 1796059800000,
+  "slot_utc": "2026-11-30T17:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796060700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036195,
+  "slot_ms": 1796060700000,
+  "slot_utc": "2026-11-30T17:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796061600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036196,
+  "slot_ms": 1796061600000,
+  "slot_utc": "2026-11-30T18:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796062500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036197,
+  "slot_ms": 1796062500000,
+  "slot_utc": "2026-11-30T18:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796063400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036198,
+  "slot_ms": 1796063400000,
+  "slot_utc": "2026-11-30T18:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796064300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036199,
+  "slot_ms": 1796064300000,
+  "slot_utc": "2026-11-30T18:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796065200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036200,
+  "slot_ms": 1796065200000,
+  "slot_utc": "2026-11-30T19:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796066100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036202,
+  "slot_ms": 1796066100000,
+  "slot_utc": "2026-11-30T19:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796067000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036203,
+  "slot_ms": 1796067000000,
+  "slot_utc": "2026-11-30T19:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796067900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036204,
+  "slot_ms": 1796067900000,
+  "slot_utc": "2026-11-30T19:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796068800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036206,
+  "slot_ms": 1796068800000,
+  "slot_utc": "2026-11-30T20:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796069700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036207,
+  "slot_ms": 1796069700000,
+  "slot_utc": "2026-11-30T20:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796070600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036208,
+  "slot_ms": 1796070600000,
+  "slot_utc": "2026-11-30T20:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796071500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036209,
+  "slot_ms": 1796071500000,
+  "slot_utc": "2026-11-30T20:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796072400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036210,
+  "slot_ms": 1796072400000,
+  "slot_utc": "2026-11-30T21:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796073300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036212,
+  "slot_ms": 1796073300000,
+  "slot_utc": "2026-11-30T21:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796074200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036213,
+  "slot_ms": 1796074200000,
+  "slot_utc": "2026-11-30T21:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796075100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036214,
+  "slot_ms": 1796075100000,
+  "slot_utc": "2026-11-30T21:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796076000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036215,
+  "slot_ms": 1796076000000,
+  "slot_utc": "2026-11-30T22:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796076900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036216,
+  "slot_ms": 1796076900000,
+  "slot_utc": "2026-11-30T22:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796077800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036218,
+  "slot_ms": 1796077800000,
+  "slot_utc": "2026-11-30T22:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796078700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036219,
+  "slot_ms": 1796078700000,
+  "slot_utc": "2026-11-30T22:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796079600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036220,
+  "slot_ms": 1796079600000,
+  "slot_utc": "2026-11-30T23:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796080500000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036221,
+  "slot_ms": 1796080500000,
+  "slot_utc": "2026-11-30T23:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796081400000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036223,
+  "slot_ms": 1796081400000,
+  "slot_utc": "2026-11-30T23:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796082300000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036224,
+  "slot_ms": 1796082300000,
+  "slot_utc": "2026-11-30T23:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796083200000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036225,
+  "slot_ms": 1796083200000,
+  "slot_utc": "2026-12-01T00:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796084100000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036227,
+  "slot_ms": 1796084100000,
+  "slot_utc": "2026-12-01T00:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796085000000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036228,
+  "slot_ms": 1796085000000,
+  "slot_utc": "2026-12-01T00:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796085900000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036230,
+  "slot_ms": 1796085900000,
+  "slot_utc": "2026-12-01T00:45:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796086800000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036231,
+  "slot_ms": 1796086800000,
+  "slot_utc": "2026-12-01T01:00:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796087700000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036232,
+  "slot_ms": 1796087700000,
+  "slot_utc": "2026-12-01T01:15:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796088600000",
+  "reason": "no forecast in slot window (scheduler not running)",
+  "recorded_ms": 1796090036233,
+  "slot_ms": 1796088600000,
+  "slot_utc": "2026-12-01T01:30:00.000Z"
+ },
+ {
+  "experiment": "KX_ETH_with",
+  "gap_id": "KX_ETH_with:1796089500000",
+  "reason": "slot start missed by > 5 min (scheduler not running)",
+  "recorded_ms": 1796090036235,
+  "slot_ms": 1796089500000,
+  "slot_utc": "2026-12-01T01:45:00.000Z"
  }
 ]
