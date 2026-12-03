@@ -37822,5 +37822,698 @@
    }
   ],
   "z": -0.05740125053523285
+ },
+ {
+  "base": "BNB",
+  "code_commit": "bcdf604f8a52de23ed263a1a4c1be787e33b6447",
+  "context": {
+   "cross_exchange": {
+    "binance": 519.15,
+    "binance_premium_bps": 8.09669770400756,
+    "divergence_flag": false,
+    "median_other": 518.73,
+    "prices": {
+     "coinbase:BNB-USD": 518.52,
+     "kraken:BNBUSD": 518.73,
+     "okx:BNB-USDT": 519.3
+    }
+   },
+   "derivatives": {
+    "available": true,
+    "funding_rate_8h": 9.9531436814e-05,
+    "inst_id": "BNB-USDT-SWAP",
+    "liquidations_1h_count": 3,
+    "liquidations_1h_long_contracts": 189.0,
+    "liquidations_1h_short_contracts": 0,
+    "open_interest_usd": 32020807.266,
+    "source": "okx"
+   },
+   "order_book": {
+    "ask_depth_10bps_usd": 301086.94879,
+    "ask_depth_50bps_usd": 961057.55087,
+    "best_ask": 519.22,
+    "best_bid": 519.21,
+    "bid_depth_10bps_usd": 279921.92422,
+    "bid_depth_50bps_usd": 666889.38455,
+    "buy_impact_bps": 0.09629922093967735,
+    "fetched_ms": 1796318645922,
+    "imbalance_10bps": -0.03642805738981499,
+    "imbalance_50bps": -0.18069886672571828,
+    "mid": 519.215,
+    "ok": true,
+    "sell_impact_bps": 0.09629922093967735,
+    "spread_bps": 0.19259844187843003
+   },
+   "sentiment": {
+    "available": true,
+    "classification": "Extreme Fear",
+    "source": "alternative.me (daily)",
+    "timestamp_ms": 1796256000000,
+    "value": 13
+   }
+  },
+  "costs": {
+   "assumptions": "Binance retail taker fee 0.10%/side (assumption); half-spread from the live order book; slippage = max(1 bp, book-walk impact for $1,000 beyond half-spread).",
+   "fee_per_side": 0.001,
+   "half_spread_measured": 9.629922093921501e-06,
+   "round_trip": 0.0022192598441878432,
+   "short_borrow_for_horizon": 3.3333333333333333e-06,
+   "slippage_per_side": 0.0001
+  },
+  "created_local_ms": 1796318647497,
+  "cycle_seconds": 31.9,
+  "data_timestamps": {
+   "book_fetched_ms": 1796318645922,
+   "features_bar_close_ms": 1796318580000,
+   "last_bar_close_ms": 1796318580000,
+   "server_clock_offset_ms": 0
+  },
+  "direction": "UP",
+  "evidence_against": [
+   {
+    "indicator": "60-min momentum",
+    "lean": -1,
+    "reading": "-1.08% over 60 min",
+    "value": -0.010762349997831322
+   },
+   {
+    "indicator": "Trend MA(60) vs MA(1440)",
+    "lean": -1,
+    "reading": "MA60 below 24h MA",
+    "value": -0.03640507658008843
+   },
+   {
+    "indicator": "MACD histogram",
+    "lean": -1,
+    "reading": "negative",
+    "value": -0.002159946596398824
+   },
+   {
+    "indicator": "BTC 60-min trend",
+    "lean": -1,
+    "reading": "BTC -0.97% (beta 0.67)",
+    "value": -0.009732573779505316
+   }
+  ],
+  "evidence_for": [
+   {
+    "indicator": "Model signal (lgbm_reg_huber)",
+    "lean": 1,
+    "reading": "z = +0.09, strongest of 30 coins; LightGBM with Huber loss (robust to fat tails).",
+    "value": 0.09321513244589284
+   },
+   {
+    "indicator": "Perp liquidations last hour (OKX, contrarian)",
+    "lean": 1,
+    "reading": "3 liquidations: longs 189 vs shorts 0 contracts (forced selling often overshoots)",
+    "value": 189.0
+   },
+   {
+    "indicator": "Fear & Greed index (daily, contrarian)",
+    "lean": 1,
+    "reading": "13 (Extreme Fear)",
+    "value": 13
+   }
+  ],
+  "evidence_neutral": [
+   {
+    "indicator": "Model backtest record (untouched test period)",
+    "lean": 0,
+    "reading": "51.5% directional accuracy, n=7632",
+    "value": 0.5153301886792453
+   },
+   {
+    "indicator": "RSI(60, 1m)",
+    "lean": 0,
+    "reading": "46.3 (mean-reversion view: <40 oversold, >60 overbought)",
+    "value": 46.25269962610849
+   },
+   {
+    "indicator": "10-min move (short-term reversal view)",
+    "lean": 0,
+    "reading": "-0.20% over 10 min; large moves tend to partly revert",
+    "value": -0.002035174652236904
+   },
+   {
+    "indicator": "RSI(14, 1m)",
+    "lean": 0,
+    "reading": "35.1 (neutral)",
+    "value": 35.132653989318214
+   },
+   {
+    "indicator": "Bollinger %B(60)",
+    "lean": 0,
+    "reading": "0.08 (below lower band <0, above upper >1)",
+    "value": 0.07805787890410845
+   },
+   {
+    "indicator": "4h breakout",
+    "lean": 0,
+    "reading": "inside 4h range",
+    "value": 0.0
+   },
+   {
+    "indicator": "Taker buy imbalance (60m)",
+    "lean": 0,
+    "reading": "+0.4 pp vs 50%",
+    "value": 0.0036328896493170726
+   },
+   {
+    "indicator": "Order book imbalance (+/-10 bps)",
+    "lean": 0,
+    "reading": "-0.04 (bid minus ask depth share)",
+    "value": -0.03642805738981499
+   },
+   {
+    "indicator": "Perp funding rate (OKX, contrarian)",
+    "lean": 0,
+    "reading": "+0.0100% per 8h",
+    "value": 9.9531436814e-05
+   },
+   {
+    "indicator": "Binance premium vs other exchanges",
+    "lean": 0,
+    "reading": "+8.1 bps (premiums tend to converge)",
+    "value": 8.09669770400756
+   }
+  ],
+  "exchange": "binance",
+  "expected_move_pct": 0.015542795374923202,
+  "expected_net_long_pct": -0.20638318904386113,
+  "experiment": "G2_10min",
+  "expiry_ms": 1796319247420,
+  "expiry_utc": "2026-12-03T17:34:07.420Z",
+  "features": {
+   "ac_10": -0.016868254316374946,
+   "ac_60": 0.111738422570774,
+   "atr_60": 0.001626391087030977,
+   "bb_pctb_240": 0.5463680278733162,
+   "bb_pctb_60": 0.07805787890410845,
+   "bb_width_240": 0.046213100024461114,
+   "bb_width_60": 0.016199082840497155,
+   "beta_btc": 0.6708366000188867,
+   "breadth_60": 0.03333333333333333,
+   "brk_1440": 0.0,
+   "brk_240": 0.0,
+   "brk_60": 0.0,
+   "btc_r_10": -0.004063485237317366,
+   "btc_r_240": 0.03398853375367672,
+   "btc_r_30": -0.008908794361371264,
+   "btc_r_5": -0.0012343924480209267,
+   "btc_r_60": -0.009732573779505316,
+   "btc_trend": -0.09934162851778083,
+   "btc_vol_1440": 0.0017874234803059803,
+   "btc_vol_ratio": 0.7978469061727657,
+   "corr_btc": 0.9353095379408335,
+   "dev_ma_1440": -0.04326361807087853,
+   "dev_ma_240": 0.0021405177664401975,
+   "dev_ma_30": -0.003556288623064674,
+   "dev_ma_60": -0.0068585414907902376,
+   "disp_60": 0.0059130394156291614,
+   "eth_r_10": 0.0016137545009744514,
+   "eth_r_60": -0.003522580014009513,
+   "ewm_drift_240": -2.8491990293790593e-05,
+   "ewm_drift_60": -2.6620045862731503e-05,
+   "hod_cos": -0.25881904510252063,
+   "hod_sin": -0.9659258262890683,
+   "ma_x_10_60": -0.006341675607898474,
+   "ma_x_30_240": 0.005696806389505429,
+   "ma_x_60_1440": -0.03640507658008843,
+   "macd": 0.0011425951373195786,
+   "macd_hist": -0.002159946596398824,
+   "mkt_r_10": 0.0005826171552814174,
+   "mkt_r_60": -0.011905182608630953,
+   "pos_1440": 0.3034379671150966,
+   "pos_240": 0.6477362986497212,
+   "pos_60": 0.08322147651005322,
+   "r_1": -0.0010373046379426043,
+   "r_10": -0.002035174652236904,
+   "r_1440": -0.07899692616724963,
+   "r_240": 0.025953232711169782,
+   "r_30": -0.009049662372952127,
+   "r_5": -0.0004227354891748192,
+   "r_60": -0.010762349997831322,
+   "rel_vol_10": 1.1055636967859965,
+   "rel_vol_60": 0.7150082789001476,
+   "resid_r_10": 0.0006907599685920165,
+   "resid_r_240": 0.0031524802882261227,
+   "resid_r_60": -0.0042333832941550105,
+   "rsi_14": 35.132653989318214,
+   "rsi_60": 46.25269962610849,
+   "sig1m": 0.001298202618563587,
+   "tbr_10": 0.04031119917638726,
+   "tbr_30": -0.009831696823662806,
+   "tbr_60": 0.0036328896493170726,
+   "trades_rel_10": 0.77862338281488,
+   "vol_1440": 0.0012820024191801211,
+   "vol_240": 0.001743148673037293,
+   "vol_30": 0.000870577781673036,
+   "vol_60": 0.0009434551493262574,
+   "vol_ratio": 0.7359230647393201,
+   "xs_rank_r_10": -0.3666666666666667,
+   "xs_rank_r_240": -0.3,
+   "xs_rank_r_60": 0.09999999999999998,
+   "xs_rank_rel_vol_60": -0.26666666666666666,
+   "xs_rank_resid_r_60": 0.0,
+   "xs_rank_tbr_60": 0.09999999999999998,
+   "xs_rank_vol_60": -0.4,
+   "xs_rel_r_10": -0.0026177918075183217,
+   "xs_rel_r_60": 0.0011428326107996312
+  },
+  "forecast_id": "G10-000025",
+  "horizon_min": 10,
+  "long_signal": false,
+  "model_sha256": "df255540cb939638cb9c810fc41072d7c774fc429ddf31b9376bbad0c7114be4",
+  "model_version": "G2_10min-v1-lgbm_reg_huber",
+  "mu_log": 0.00015541587607634198,
+  "n_examined": 30,
+  "opportunity_label": "NO - expected move is smaller than estimated round-trip costs; spot action = stay in cash",
+  "origin_ms": 1796318647420,
+  "origin_utc": "2026-12-03T17:24:07.420Z",
+  "p0": 519.15,
+  "p_direction": 0.5148291383664153,
+  "p_up": 0.5148291383664153,
+  "pair": "BNB/USDT",
+  "pi50": [
+   518.1758636002367,
+   520.2645699695456
+  ],
+  "pi80": [
+   516.9443596146558,
+   521.5694507174486
+  ],
+  "pred_price": 519.2306904221889,
+  "probability_status": "Calibrated on walk-forward out-of-sample backtest forecasts of this exact model; NOT yet validated on forward data (forward calibration is reported on the dashboard as outcomes accumulate).",
+  "quote": "USDT",
+  "ref_trade_id": 881386365,
+  "ref_trade_ms": 1796318647242,
+  "ref_trade_utc": "2026-12-03T17:24:07.242Z",
+  "rules": {
+   "flat": "Direction is scored against the last Binance trade at or before the expiry instant versus the reference trade price. If the two prices are identical the outcome is FLAT and counts as an INCORRECT direction for both UP and DOWN forecasts (rule fixed before testing).",
+   "verification": "Last Binance aggTrade at or before expiry_ms (same pair)."
+  },
+  "scan_counts": {
+   "binance_universe": 30,
+   "markets_analyzed": 30,
+   "markets_discovered": 11704,
+   "markets_quality_passed": 211,
+   "unique_assets_passed": 68
+  },
+  "scan_id": "SNAP:G2_shared:1796318580000",
+  "sigma_log": 0.004105277139055724,
+  "slot_ms": 1796318400000,
+  "slot_utc": "2026-12-03T17:20:00.000Z",
+  "strategy": "lgbm_reg_huber",
+  "strategy_family": "tree_ml",
+  "strategy_hypothesis": "LightGBM with Huber loss (robust to fat tails).",
+  "symbol": "BNBUSDT",
+  "test_number": 25,
+  "theoretical_short_signal": false,
+  "three_class": {
+   "definition": "SIDEWAYS = |log return| <= 0.250% over 10 min",
+   "p_down": 0.20209442973507163,
+   "p_sideways": 0.5725955104947535,
+   "p_up": 0.22531005977017482,
+   "sideways_tau_pct": 0.25
+  },
+  "top_candidates": [
+   {
+    "symbol": "BNBUSDT",
+    "z": 0.09321513244589284
+   },
+   {
+    "symbol": "BTCUSDT",
+    "z": 0.08295382984189105
+   },
+   {
+    "symbol": "ZECUSDT",
+    "z": 0.07830461423232228
+   },
+   {
+    "symbol": "UNIUSDT",
+    "z": 0.07679682732938266
+   },
+   {
+    "symbol": "XRPUSDT",
+    "z": 0.07585960629362405
+   }
+  ],
+  "touch": {
+   "+0.25%": {
+    "p": 0.42184316299624625,
+    "price": 520.447875
+   },
+   "+0.5%": {
+    "p": 0.1640584887641539,
+    "price": 521.7457499999999
+   },
+   "+1%": {
+    "p": 0.05014170530212292,
+    "price": 524.3415
+   },
+   "-0.25%": {
+    "p": 0.42173205197058683,
+    "price": 517.852125
+   },
+   "-0.5%": {
+    "p": 0.15069231108749997,
+    "price": 516.55425
+   },
+   "-1%": {
+    "p": 0.04138005358085936,
+    "price": 513.9585
+   }
+  },
+  "z": 0.09321513244589284
+ },
+ {
+  "base": "PUMP",
+  "code_commit": "bcdf604f8a52de23ed263a1a4c1be787e33b6447",
+  "context": {
+   "cross_exchange": {
+    "binance": 0.002628,
+    "binance_premium_bps": 3.806623524933439,
+    "divergence_flag": false,
+    "median_other": 0.002627,
+    "prices": {
+     "coinbase:PUMP-USD": 0.002625,
+     "kraken:PUMPUSD": 0.002627,
+     "okx:PUMP-USDT": 0.002629
+    }
+   },
+   "derivatives": {
+    "available": true,
+    "funding_rate_8h": 0.0001,
+    "inst_id": "PUMP-USDT-SWAP",
+    "liquidations_1h_count": 6,
+    "liquidations_1h_long_contracts": 473.0,
+    "liquidations_1h_short_contracts": 0,
+    "open_interest_usd": 15914116.8,
+    "source": "okx"
+   },
+   "order_book": {
+    "ask_depth_10bps_usd": 16853.886177,
+    "ask_depth_50bps_usd": 172855.845,
+    "best_ask": 0.002628,
+    "best_bid": 0.002627,
+    "bid_depth_10bps_usd": 36122.938809,
+    "bid_depth_50bps_usd": 180867.164093,
+    "buy_impact_bps": 1.9029495718370093,
+    "fetched_ms": 1796318656615,
+    "imbalance_10bps": 0.3637260752620068,
+    "imbalance_50bps": 0.022648566497108145,
+    "mid": 0.0026275,
+    "ok": true,
+    "sell_impact_bps": 1.9029495718370093,
+    "spread_bps": 3.805899143673198
+   },
+   "sentiment": {
+    "available": true,
+    "classification": "Extreme Fear",
+    "source": "alternative.me (daily)",
+    "timestamp_ms": 1796256000000,
+    "value": 13
+   }
+  },
+  "costs": {
+   "assumptions": "Binance retail taker fee 0.10%/side (assumption); half-spread from the live order book; slippage = max(1 bp, book-walk impact for $1,000 beyond half-spread).",
+   "fee_per_side": 0.001,
+   "half_spread_measured": 0.0001902949571836599,
+   "round_trip": 0.00258058991436732,
+   "short_borrow_for_horizon": 3.3333333333333333e-06,
+   "slippage_per_side": 0.0001
+  },
+  "created_local_ms": 1796318657864,
+  "cycle_seconds": 10.36,
+  "data_timestamps": {
+   "book_fetched_ms": 1796318656615,
+   "features_bar_close_ms": 1796318640000,
+   "last_bar_close_ms": 1796318640000,
+   "server_clock_offset_ms": -1
+  },
+  "direction": "UP",
+  "evidence_against": [
+   {
+    "indicator": "60-min momentum",
+    "lean": -1,
+    "reading": "-1.85% over 60 min",
+    "value": -0.01845974437279807
+   },
+   {
+    "indicator": "Trend MA(60) vs MA(1440)",
+    "lean": -1,
+    "reading": "MA60 below 24h MA",
+    "value": -0.037448168259099926
+   },
+   {
+    "indicator": "MACD histogram",
+    "lean": -1,
+    "reading": "negative",
+    "value": -0.003275375792261614
+   },
+   {
+    "indicator": "BTC 60-min trend",
+    "lean": -1,
+    "reading": "BTC -1.08% (beta 0.98)",
+    "value": -0.010810819919868209
+   }
+  ],
+  "evidence_for": [
+   {
+    "indicator": "Model signal (lgbm_reg_huber)",
+    "lean": 1,
+    "reading": "z = +0.07, strongest of 30 coins; LightGBM with Huber loss (robust to fat tails).",
+    "value": 0.07151995176166216
+   },
+   {
+    "indicator": "Order book imbalance (+/-10 bps)",
+    "lean": 1,
+    "reading": "+0.36 (bid minus ask depth share)",
+    "value": 0.3637260752620068
+   },
+   {
+    "indicator": "Perp liquidations last hour (OKX, contrarian)",
+    "lean": 1,
+    "reading": "6 liquidations: longs 473 vs shorts 0 contracts (forced selling often overshoots)",
+    "value": 473.0
+   },
+   {
+    "indicator": "Fear & Greed index (daily, contrarian)",
+    "lean": 1,
+    "reading": "13 (Extreme Fear)",
+    "value": 13
+   }
+  ],
+  "evidence_neutral": [
+   {
+    "indicator": "Model backtest record (untouched test period)",
+    "lean": 0,
+    "reading": "51.5% directional accuracy, n=7632",
+    "value": 0.5153301886792453
+   },
+   {
+    "indicator": "RSI(60, 1m)",
+    "lean": 0,
+    "reading": "42.6 (mean-reversion view: <40 oversold, >60 overbought)",
+    "value": 42.63568618985462
+   },
+   {
+    "indicator": "10-min move (short-term reversal view)",
+    "lean": 0,
+    "reading": "+0.00% over 10 min; large moves tend to partly revert",
+    "value": 0.0
+   },
+   {
+    "indicator": "RSI(14, 1m)",
+    "lean": 0,
+    "reading": "39.2 (neutral)",
+    "value": 39.23140242221255
+   },
+   {
+    "indicator": "Bollinger %B(60)",
+    "lean": 0,
+    "reading": "0.19 (below lower band <0, above upper >1)",
+    "value": 0.19183941790179496
+   },
+   {
+    "indicator": "4h breakout",
+    "lean": 0,
+    "reading": "inside 4h range",
+    "value": 0.0
+   },
+   {
+    "indicator": "Taker buy imbalance (60m)",
+    "lean": 0,
+    "reading": "-4.3 pp vs 50%",
+    "value": -0.04267693165708991
+   },
+   {
+    "indicator": "Perp funding rate (OKX, contrarian)",
+    "lean": 0,
+    "reading": "+0.0100% per 8h",
+    "value": 0.0001
+   },
+   {
+    "indicator": "Binance premium vs other exchanges",
+    "lean": 0,
+    "reading": "+3.8 bps (premiums tend to converge)",
+    "value": 3.806623524933439
+   }
+  ],
+  "exchange": "binance",
+  "expected_move_pct": 0.02013014886399489,
+  "expected_net_long_pct": -0.2379288425727371,
+  "experiment": "A_10min",
+  "expiry_ms": 1796319257753,
+  "expiry_utc": "2026-12-03T17:34:17.753Z",
+  "features": {
+   "ac_10": -0.04650636285931188,
+   "ac_60": 0.03330004013384524,
+   "atr_60": 0.0025691143962811172,
+   "bb_pctb_240": 0.18427581915744837,
+   "bb_pctb_60": 0.19183941790179496,
+   "bb_width_240": 0.05611217904414326,
+   "bb_width_60": 0.035432029825685996,
+   "beta_btc": 0.981100361765068,
+   "breadth_60": 0.03333333333333333,
+   "brk_1440": 0.0,
+   "brk_240": 0.0,
+   "brk_60": 0.0,
+   "btc_r_10": -0.001818681979560921,
+   "btc_r_240": 0.031593324579482385,
+   "btc_r_30": -0.011296104499582071,
+   "btc_r_5": -0.005650938350990842,
+   "btc_r_60": -0.010810819919868209,
+   "btc_trend": -0.10223018801015016,
+   "btc_vol_1440": 0.00178828018235076,
+   "btc_vol_ratio": 0.8086158713658691,
+   "corr_btc": 0.7799381707303517,
+   "dev_ma_1440": -0.04842697029285237,
+   "dev_ma_240": -0.017874777991683466,
+   "dev_ma_30": -0.003049843860846835,
+   "dev_ma_60": -0.010978802033752011,
+   "disp_60": 0.0062013084078082845,
+   "eth_r_10": 0.0017902881674611848,
+   "eth_r_60": -0.004381364857946934,
+   "ewm_drift_240": -5.2072701114650005e-05,
+   "ewm_drift_60": -0.0001683388295863875,
+   "hod_cos": -0.25881904510252063,
+   "hod_sin": -0.9659258262890683,
+   "ma_x_10_60": -0.010446624273824737,
+   "ma_x_30_240": -0.01482493413083692,
+   "ma_x_60_1440": -0.037448168259099926,
+   "macd": -0.00513608334055786,
+   "macd_hist": -0.003275375792261614,
+   "mkt_r_10": 0.0004872389027347971,
+   "mkt_r_60": -0.011829299942432767,
+   "pos_1440": 0.3076923076923077,
+   "pos_240": 0.2696629213483142,
+   "pos_60": 0.0987654320987626,
+   "r_1": -0.0026580611814761568,
+   "r_10": 0.0,
+   "r_1440": -0.09600126483528548,
+   "r_240": 0.01687156584000693,
+   "r_30": -0.008707228965929126,
+   "r_5": 0.00038030044192893797,
+   "r_60": -0.01845974437279807,
+   "rel_vol_10": 1.484802336842813,
+   "rel_vol_60": 1.1042960356503047,
+   "resid_r_10": 0.0017843095480828295,
+   "resid_r_240": -0.01412465633428445,
+   "resid_r_60": -0.007853245038438367,
+   "rsi_14": 39.23140242221255,
+   "rsi_60": 42.63568618985462,
+   "sig1m": 0.002191339105458833,
+   "tbr_10": 0.0732516412217662,
+   "tbr_30": -0.05980535616759014,
+   "tbr_60": -0.04267693165708991,
+   "trades_rel_10": 1.3500409294125055,
+   "vol_1440": 0.0022495146406268287,
+   "vol_240": 0.0029892455507798702,
+   "vol_30": 0.0013828652204944131,
+   "vol_60": 0.001489447657742329,
+   "vol_ratio": 0.6621195660799494,
+   "xs_rank_r_10": -0.04999999999999999,
+   "xs_rank_r_240": -0.3666666666666667,
+   "xs_rank_r_60": -0.3666666666666667,
+   "xs_rank_rel_vol_60": 0.1333333333333333,
+   "xs_rank_resid_r_60": -0.26666666666666666,
+   "xs_rank_tbr_60": -0.13333333333333336,
+   "xs_rank_vol_60": 0.2666666666666667,
+   "xs_rel_r_10": -0.0004872389027347971,
+   "xs_rel_r_60": -0.006630444430365303
+  },
+  "forecast_id": "A-000030",
+  "horizon_min": 10,
+  "long_signal": false,
+  "model_sha256": "b7d2188c2ee95a80b73376239937e6318085463b2dad9d9223c19048b5d31863",
+  "model_version": "A_10min-v1-lgbm_reg_huber",
+  "mu_log": 0.00020128123021386285,
+  "n_examined": 30,
+  "opportunity_label": "NO - expected move is smaller than estimated round-trip costs; spot action = stay in cash",
+  "origin_ms": 1796318657753,
+  "origin_utc": "2026-12-03T17:24:17.753Z",
+  "p0": 0.002628,
+  "p_direction": 0.5093543826122543,
+  "p_up": 0.5093543826122543,
+  "pair": "PUMP/USDT",
+  "pi50": [
+   0.0026195216704589215,
+   0.0026373697228011007
+  ],
+  "pi80": [
+   0.0026090215939777034,
+   0.002648545021326773
+  ],
+  "pred_price": 0.0026285290203121457,
+  "probability_status": "Calibrated on walk-forward out-of-sample backtest forecasts of this exact model; NOT yet validated on forward data (forward calibration is reported on the dashboard as outcomes accumulate).",
+  "quote": "USDT",
+  "ref_trade_id": 34649938,
+  "ref_trade_ms": 1796318657518,
+  "ref_trade_utc": "2026-12-03T17:24:17.518Z",
+  "rules": {
+   "flat": "Direction is scored against the last Binance trade at or before the expiry instant versus the reference trade price. If the two prices are identical the outcome is FLAT and counts as an INCORRECT direction for both UP and DOWN forecasts (rule fixed before testing).",
+   "verification": "Last Binance aggTrade at or before expiry_ms (same pair)."
+  },
+  "scan_counts": {
+   "binance_universe": 30,
+   "markets_analyzed": 30,
+   "markets_discovered": 11704,
+   "markets_quality_passed": 209,
+   "unique_assets_passed": 67
+  },
+  "scan_id": "A_10min:1796318400000",
+  "sigma_log": 0.006929622699045829,
+  "slot_ms": 1796318400000,
+  "slot_utc": "2026-12-03T17:20:00.000Z",
+  "strategy": "lgbm_reg_huber",
+  "strategy_family": "tree_ml",
+  "strategy_hypothesis": "LightGBM with Huber loss (robust to fat tails).",
+  "symbol": "PUMPUSDT",
+  "test_number": 30,
+  "theoretical_short_signal": false,
+  "top_candidates": [
+   {
+    "symbol": "PUMPUSDT",
+    "z": 0.07151995176166216
+   },
+   {
+    "symbol": "BNBUSDT",
+    "z": 0.06654326395963323
+   },
+   {
+    "symbol": "BTCUSDT",
+    "z": 0.0618379420256099
+   },
+   {
+    "symbol": "UNIUSDT",
+    "z": 0.056361481000500445
+   },
+   {
+    "symbol": "NEARUSDT",
+    "z": 0.05585482560735278
+   }
+  ],
+  "z": 0.07151995176166216
  }
 ]

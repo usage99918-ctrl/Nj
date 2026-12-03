@@ -6229,5 +6229,170 @@
   "trade_id": 102443117,
   "verified_ms": 1796224883423,
   "verified_utc": "2026-12-02T15:21:23.423Z"
+ },
+ {
+  "abs_pred_error_pct": 0.1554895299865411,
+  "actual_class3": "SIDEWAYS",
+  "actual_direction": "DOWN",
+  "actual_return_pct": -0.16489988221437546,
+  "argmax_class3_correct": true,
+  "brier": 0.2727448346684165,
+  "brier3": 0.019936432496695206,
+  "correct": true,
+  "dir_gross_pct": 0.16489988221437546,
+  "dir_net_pct": -0.0788211361187569,
+  "exchange": "binance",
+  "experiment": "G2_5min",
+  "expiry_ms": 1796225201753,
+  "expiry_utc": "2026-12-02T15:26:41.753Z",
+  "forecast_id": "G5-000029",
+  "in_pi50": false,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.1651722510618292,
+  "p1": 42.38,
+  "p1_trade_ms": 1796225201375,
+  "p1_trade_utc": "2026-12-02T15:26:41.375Z",
+  "path_max_pct": 0.11778563015312216,
+  "path_method": "1m candles inside window + aggTrades for partial edge minutes",
+  "path_min_pct": -0.21201413427562876,
+  "pred_error_abs": 0.06589646280829697,
+  "pred_error_pct": 0.1554895299865411,
+  "short_is_theoretical": true,
+  "status": "VERIFIED",
+  "symbol": "LTCUSDT",
+  "timing_gap_ms": 378,
+  "touch_results": {
+   "+0.25%": {
+    "brier": 0.012109939155497922,
+    "hit": false,
+    "p": 0.11004516870584516
+   },
+   "+0.5%": {
+    "brier": 0.0006208955520331248,
+    "hit": false,
+    "p": 0.024917775824361308
+   },
+   "-0.25%": {
+    "brier": 0.01775870432286444,
+    "hit": false,
+    "p": 0.13326178868251934
+   },
+   "-0.5%": {
+    "brier": 0.0007471119633041844,
+    "hit": false,
+    "p": 0.02733334892222657
+   }
+  },
+  "trade_id": 339097541,
+  "verified_ms": 1796318612308,
+  "verified_utc": "2026-12-03T17:23:32.308Z"
+ },
+ {
+  "abs_pred_error_pct": 0.1594974124100701,
+  "actual_class3": "SIDEWAYS",
+  "actual_direction": "UP",
+  "actual_return_pct": 0.1502178158329759,
+  "argmax_class3_correct": true,
+  "brier": 0.25582378117026716,
+  "brier3": 0.27387321450789737,
+  "correct": false,
+  "dir_gross_pct": -0.1502178158329759,
+  "dir_net_pct": -0.3855740591039505,
+  "exchange": "binance",
+  "experiment": "G2_10min",
+  "expiry_ms": 1796225502993,
+  "expiry_utc": "2026-12-02T15:31:42.993Z",
+  "forecast_id": "G10-000024",
+  "in_pi50": true,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.14999250037499579,
+  "p1": 66.67,
+  "p1_trade_ms": 1796225498116,
+  "p1_trade_utc": "2026-12-02T15:31:38.116Z",
+  "path_max_pct": 0.18026137899955774,
+  "path_method": "1m candles inside window + aggTrades for partial edge minutes",
+  "path_min_pct": -0.3304791948325003,
+  "pred_error_abs": 0.10633692485379242,
+  "pred_error_pct": -0.1594974124100701,
+  "short_is_theoretical": true,
+  "status": "VERIFIED",
+  "symbol": "HYPEUSDT",
+  "timing_gap_ms": 4877,
+  "touch_results": {
+   "+0.25%": {
+    "brier": 0.1690633783393079,
+    "hit": false,
+    "p": 0.4111731731756194
+   },
+   "+0.5%": {
+    "brier": 0.025003682721093826,
+    "hit": false,
+    "p": 0.15812552836621235
+   },
+   "+1%": {
+    "brier": 0.002312782199689958,
+    "hit": false,
+    "p": 0.048091394237326474
+   },
+   "-0.25%": {
+    "brier": 0.3153528526667264,
+    "hit": true,
+    "p": 0.43843713382495947
+   },
+   "-0.5%": {
+    "brier": 0.02548011220015824,
+    "hit": false,
+    "p": 0.15962491096366582
+   },
+   "-1%": {
+    "brier": 0.0019509829361538025,
+    "hit": false,
+    "p": 0.04416993248980354
+   }
+  },
+  "trade_id": 5763090,
+  "verified_ms": 1796318612308,
+  "verified_utc": "2026-12-03T17:23:32.308Z"
+ },
+ {
+  "abs_pred_error_pct": 0.24934046016319433,
+  "actual_direction": "UP",
+  "actual_return_pct": 0.2404207362884936,
+  "brier": 0.2558237820362256,
+  "correct": false,
+  "dir_gross_pct": -0.2404207362884936,
+  "dir_net_pct": -0.4856496114927532,
+  "exchange": "binance",
+  "experiment": "A_10min",
+  "expiry_ms": 1796225509611,
+  "expiry_utc": "2026-12-02T15:31:49.611Z",
+  "forecast_id": "A-000029",
+  "in_pi50": false,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.23984410133413014,
+  "p1": 66.71,
+  "p1_trade_ms": 1796225506380,
+  "p1_trade_utc": "2026-12-02T15:31:46.380Z",
+  "pred_error_abs": 0.16633502097486996,
+  "pred_error_pct": -0.24934046016319433,
+  "short_is_theoretical": true,
+  "status": "VERIFIED",
+  "symbol": "HYPEUSDT",
+  "timing_gap_ms": 3231,
+  "trade_id": 5763100,
+  "verified_ms": 1796318612308,
+  "verified_utc": "2026-12-03T17:23:32.308Z"
  }
 ]
