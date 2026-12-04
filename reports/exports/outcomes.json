@@ -6394,5 +6394,109 @@
   "trade_id": 5763100,
   "verified_ms": 1796318612308,
   "verified_utc": "2026-12-03T17:23:32.308Z"
+ },
+ {
+  "abs_pred_error_pct": 0.21243518464264532,
+  "actual_class3": "SIDEWAYS",
+  "actual_direction": "DOWN",
+  "actual_return_pct": -0.1964750072233401,
+  "argmax_class3_correct": true,
+  "brier": 0.2650490417111056,
+  "brier3": 0.27428137921282386,
+  "correct": false,
+  "dir_gross_pct": -0.1964750072233401,
+  "dir_net_pct": -0.4184009916421244,
+  "exchange": "binance",
+  "experiment": "G2_10min",
+  "expiry_ms": 1796319247420,
+  "expiry_utc": "2026-12-03T17:34:07.420Z",
+  "forecast_id": "G10-000025",
+  "in_pi50": false,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.1968617914422932,
+  "p1": 518.13,
+  "p1_trade_ms": 1796319247281,
+  "p1_trade_utc": "2026-12-03T17:34:07.281Z",
+  "path_max_pct": 0.14254069151498072,
+  "path_method": "1m candles inside window + aggTrades for partial edge minutes",
+  "path_min_pct": -0.33708947317731,
+  "pred_error_abs": 1.1006904221889044,
+  "pred_error_pct": 0.21243518464264532,
+  "short_is_theoretical": false,
+  "status": "VERIFIED",
+  "symbol": "BNBUSDT",
+  "timing_gap_ms": 139,
+  "touch_results": {
+   "+0.25%": {
+    "brier": 0.17795165416667758,
+    "hit": false,
+    "p": 0.42184316299624625
+   },
+   "+0.5%": {
+    "brier": 0.026915187735578015,
+    "hit": false,
+    "p": 0.1640584887641539
+   },
+   "+1%": {
+    "brier": 0.0025141906106049415,
+    "hit": false,
+    "p": 0.05014170530212292
+   },
+   "-0.25%": {
+    "brier": 0.3343938197181481,
+    "hit": true,
+    "p": 0.42173205197058683
+   },
+   "-0.5%": {
+    "brier": 0.022708172620891868,
+    "hit": false,
+    "p": 0.15069231108749997
+   },
+   "-1%": {
+    "brier": 0.0017123088343547917,
+    "hit": false,
+    "p": 0.04138005358085936
+   }
+  },
+  "trade_id": 881389095,
+  "verified_ms": 1796375686032,
+  "verified_utc": "2026-12-04T09:14:46.032Z"
+ },
+ {
+  "abs_pred_error_pct": 0.017914784627393043,
+  "actual_direction": "UP",
+  "actual_return_pct": 0.038051750380496685,
+  "brier": 0.24073312186180215,
+  "correct": true,
+  "dir_gross_pct": 0.038051750380496685,
+  "dir_net_pct": -0.22000724105623531,
+  "exchange": "binance",
+  "experiment": "A_10min",
+  "expiry_ms": 1796319257753,
+  "expiry_utc": "2026-12-03T17:34:17.753Z",
+  "forecast_id": "A-000030",
+  "in_pi50": true,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.03803727653098887,
+  "p1": 0.002629,
+  "p1_trade_ms": 1796319253005,
+  "p1_trade_utc": "2026-12-03T17:34:13.005Z",
+  "pred_error_abs": 4.709796878540895e-07,
+  "pred_error_pct": -0.017914784627393043,
+  "short_is_theoretical": false,
+  "status": "VERIFIED",
+  "symbol": "PUMPUSDT",
+  "timing_gap_ms": 4748,
+  "trade_id": 34650364,
+  "verified_ms": 1796375686032,
+  "verified_utc": "2026-12-04T09:14:46.032Z"
  }
 ]
