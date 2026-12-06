@@ -7424,5 +7424,76 @@
   "trade_id": 2143230805,
   "verified_ms": 1796513263994,
   "verified_utc": "2026-12-05T23:27:43.994Z"
+ },
+ {
+  "abs_pred_error_pct": 4.304991352653687,
+  "actual_class3": "UP",
+  "actual_direction": "UP",
+  "actual_return_pct": 2.553031725173649,
+  "argmax_class3_correct": false,
+  "brier": 0.28651526459000165,
+  "brier3": 0.6976845904643674,
+  "correct": false,
+  "dir_gross_pct": -2.553031725173649,
+  "dir_net_pct": -3.163820512578793,
+  "exchange": "binance",
+  "experiment": "G2_1440min",
+  "expiry_ms": 1796518518887,
+  "expiry_utc": "2026-12-06T00:55:18.887Z",
+  "forecast_id": "G1440-000005",
+  "in_pi50": true,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 2.489474647629508,
+  "p1": 0.10926,
+  "p1_trade_ms": 1796518516414,
+  "p1_trade_utc": "2026-12-06T00:55:16.414Z",
+  "path_max_pct": 8.081471747700398,
+  "path_method": "1m candles inside window + aggTrades for partial edge minutes",
+  "path_min_pct": -6.589074525999628,
+  "pred_error_abs": 0.00470363355190942,
+  "pred_error_pct": -4.304991352653687,
+  "short_is_theoretical": true,
+  "status": "VERIFIED",
+  "symbol": "INITUSDT",
+  "timing_gap_ms": 2473,
+  "touch_results": {
+   "+10%": {
+    "brier": 0.20025285245061922,
+    "hit": false,
+    "p": 0.44749620383933897
+   },
+   "+2%": {
+    "brier": 0.00382896487538049,
+    "hit": true,
+    "p": 0.9381213698003867
+   },
+   "+5%": {
+    "brier": 0.06711075613562896,
+    "hit": true,
+    "p": 0.7409425620916686
+   },
+   "-10%": {
+    "brier": 0.2729682423750054,
+    "hit": false,
+    "p": 0.5224636278010225
+   },
+   "-2%": {
+    "brier": 0.0010074691508154456,
+    "hit": true,
+    "p": 0.9682593454570413
+   },
+   "-5%": {
+    "brier": 0.03203765681397527,
+    "hit": true,
+    "p": 0.8210093387520587
+   }
+  },
+  "trade_id": 27955314,
+  "verified_ms": 1796530321485,
+  "verified_utc": "2026-12-06T04:12:01.485Z"
  }
 ]
