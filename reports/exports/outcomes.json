@@ -10271,5 +10271,109 @@
   "trade_id": 60251294,
   "verified_ms": 1797038676566,
   "verified_utc": "2026-12-12T01:24:36.566Z"
+ },
+ {
+  "abs_pred_error_pct": 0.135326107795819,
+  "actual_class3": "SIDEWAYS",
+  "actual_direction": "UP",
+  "actual_return_pct": 0.11822875051965553,
+  "argmax_class3_correct": true,
+  "brier": 0.2869798502422348,
+  "brier3": 0.07257367032084301,
+  "correct": false,
+  "dir_gross_pct": -0.11822875051965553,
+  "dir_net_pct": -0.33858314647712445,
+  "exchange": "binance",
+  "experiment": "G2_10min",
+  "expiry_ms": 1797039298022,
+  "expiry_utc": "2026-12-12T01:34:58.022Z",
+  "forecast_id": "G10-000037",
+  "in_pi50": false,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.11808913521058617,
+  "p1": 47540.36,
+  "p1_trade_ms": 1797039295993,
+  "p1_trade_utc": "2026-12-12T01:34:55.993Z",
+  "path_max_pct": 0.3422610711516283,
+  "path_method": "1m candles inside window + aggTrades for partial edge minutes",
+  "path_min_pct": -0.2520837448735658,
+  "pred_error_abs": 64.33451882012014,
+  "pred_error_pct": -0.135326107795819,
+  "short_is_theoretical": true,
+  "status": "VERIFIED",
+  "symbol": "BTCUSDT",
+  "timing_gap_ms": 2029,
+  "touch_results": {
+   "+0.25%": {
+    "brier": 0.6390188312305232,
+    "hit": true,
+    "p": 0.2006134656935212
+   },
+   "+0.5%": {
+    "brier": 0.003998559159434733,
+    "hit": false,
+    "p": 0.06323416133257982
+   },
+   "+1%": {
+    "brier": 0.0003180146123537325,
+    "hit": false,
+    "p": 0.017832964205474436
+   },
+   "-0.25%": {
+    "brier": 0.6063760238940813,
+    "hit": true,
+    "p": 0.2212985014178531
+   },
+   "-0.5%": {
+    "brier": 0.004181993014270249,
+    "hit": false,
+    "p": 0.06466833084493714
+   },
+   "-1%": {
+    "brier": 0.00027365308589852457,
+    "hit": false,
+    "p": 0.016542463114618832
+   }
+  },
+  "trade_id": 4164431845,
+  "verified_ms": 1797090876382,
+  "verified_utc": "2026-12-12T15:54:36.382Z"
+ },
+ {
+  "abs_pred_error_pct": 0.097879634592557,
+  "actual_direction": "UP",
+  "actual_return_pct": 0.08706251088281824,
+  "brier": 0.27099792857651706,
+  "correct": false,
+  "dir_gross_pct": -0.08706251088281824,
+  "dir_net_pct": -0.32480076981010053,
+  "exchange": "binance",
+  "experiment": "A_10min",
+  "expiry_ms": 1797039309533,
+  "expiry_utc": "2026-12-12T01:35:09.533Z",
+  "forecast_id": "A-000042",
+  "in_pi50": true,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.08698677800974552,
+  "p1": 5.748,
+  "p1_trade_ms": 1797039309023,
+  "p1_trade_utc": "2026-12-12T01:35:09.023Z",
+  "pred_error_abs": 0.005626121396380412,
+  "pred_error_pct": -0.097879634592557,
+  "short_is_theoretical": true,
+  "status": "VERIFIED",
+  "symbol": "AVAXUSDT",
+  "timing_gap_ms": 510,
+  "trade_id": 249188220,
+  "verified_ms": 1797090876382,
+  "verified_utc": "2026-12-12T15:54:36.382Z"
  }
 ]
