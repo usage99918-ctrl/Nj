@@ -10715,5 +10715,66 @@
   "trade_id": 725944041,
   "verified_ms": 1797198972561,
   "verified_utc": "2026-12-13T21:56:12.561Z"
+ },
+ {
+  "abs_pred_error_pct": 0.42293778591644404,
+  "actual_class3": "UP",
+  "actual_direction": "UP",
+  "actual_return_pct": 0.4154894465680625,
+  "argmax_class3_correct": false,
+  "brier": 0.22381348385316768,
+  "brier3": 1.4547092932394288,
+  "correct": false,
+  "dir_gross_pct": -0.4154894465680625,
+  "dir_net_pct": -0.6948554585181941,
+  "exchange": "binance",
+  "experiment": "G2_5min",
+  "expiry_ms": 1797199286980,
+  "expiry_utc": "2026-12-13T22:01:26.980Z",
+  "forecast_id": "G5-000040",
+  "in_pi50": false,
+  "in_pi80": false,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.4137702747434635,
+  "p1": 120.84,
+  "p1_trade_ms": 1797199263926,
+  "p1_trade_utc": "2026-12-13T22:01:03.926Z",
+  "path_max_pct": 0.4154894465680625,
+  "path_method": "1m candles inside window + aggTrades for partial edge minutes",
+  "path_min_pct": 0.016619577862719837,
+  "pred_error_abs": 0.5110780205014294,
+  "pred_error_pct": -0.42293778591644404,
+  "short_is_theoretical": true,
+  "status": "VERIFIED",
+  "symbol": "QNTUSDT",
+  "timing_gap_ms": 23054,
+  "touch_results": {
+   "+0.25%": {
+    "brier": 0.6495033760163689,
+    "hit": true,
+    "p": 0.1940822771421583
+   },
+   "+0.5%": {
+    "brier": 0.0022476711733513113,
+    "hit": false,
+    "p": 0.047409610558950085
+   },
+   "-0.25%": {
+    "brier": 0.05093869996056978,
+    "hit": false,
+    "p": 0.22569603443696076
+   },
+   "-0.5%": {
+    "brier": 0.0025583713078199486,
+    "hit": false,
+    "p": 0.0505803450741486
+   }
+  },
+  "trade_id": 49184849,
+  "verified_ms": 1797241938788,
+  "verified_utc": "2026-12-14T09:52:18.788Z"
  }
 ]
