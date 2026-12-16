@@ -10880,5 +10880,109 @@
   "trade_id": 14872641,
   "verified_ms": 1797319389341,
   "verified_utc": "2026-12-15T07:23:09.341Z"
+ },
+ {
+  "abs_pred_error_pct": 0.5537078355604463,
+  "actual_class3": "UP",
+  "actual_direction": "UP",
+  "actual_return_pct": 0.30680608603095294,
+  "argmax_class3_correct": false,
+  "brier": 0.2879821389721936,
+  "brier3": 0.6070852400656825,
+  "correct": false,
+  "dir_gross_pct": -0.30680608603095294,
+  "dir_net_pct": -0.8244352622507753,
+  "exchange": "binance",
+  "experiment": "G2_10min",
+  "expiry_ms": 1797320013176,
+  "expiry_utc": "2026-12-15T07:33:33.176Z",
+  "forecast_id": "G10-000040",
+  "in_pi50": true,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.30586766541823573,
+  "p1": 0.1602,
+  "p1_trade_ms": 1797320012624,
+  "p1_trade_utc": "2026-12-15T07:33:32.624Z",
+  "path_max_pct": 0.9141569093982893,
+  "path_method": "1m candles inside window + aggTrades for partial edge minutes",
+  "path_min_pct": -0.8578047711476966,
+  "pred_error_abs": 0.0008870399525678363,
+  "pred_error_pct": -0.5537078355604463,
+  "short_is_theoretical": true,
+  "status": "VERIFIED",
+  "symbol": "EDENUSDT",
+  "timing_gap_ms": 552,
+  "touch_results": {
+   "+0.25%": {
+    "brier": 0.0006634908906824248,
+    "hit": true,
+    "p": 0.974241683077452
+   },
+   "+0.5%": {
+    "brier": 0.008009921671791414,
+    "hit": true,
+    "p": 0.9105018342545982
+   },
+   "+1%": {
+    "brier": 0.5363581514088079,
+    "hit": false,
+    "p": 0.7323647666353208
+   },
+   "-0.25%": {
+    "brier": 0.00024394843800223376,
+    "hit": true,
+    "p": 0.9843811511947188
+   },
+   "-0.5%": {
+    "brier": 0.0037484990633248633,
+    "hit": true,
+    "p": 0.9387750127535753
+   },
+   "-1%": {
+    "brier": 0.6218897046076771,
+    "hit": false,
+    "p": 0.7885998380723123
+   }
+  },
+  "trade_id": 15511076,
+  "verified_ms": 1797390293650,
+  "verified_utc": "2026-12-16T03:04:53.650Z"
+ },
+ {
+  "abs_pred_error_pct": 0.2735430838493147,
+  "actual_direction": "UP",
+  "actual_return_pct": 0.025010942287262417,
+  "brier": 0.28798213972546677,
+  "correct": false,
+  "dir_gross_pct": -0.025010942287262417,
+  "dir_net_pct": -0.4478428880739326,
+  "exchange": "binance",
+  "experiment": "A_10min",
+  "expiry_ms": 1797320021006,
+  "expiry_utc": "2026-12-15T07:33:41.006Z",
+  "forecast_id": "A-000045",
+  "in_pi50": true,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.025004688379082207,
+  "p1": 0.15997,
+  "p1_trade_ms": 1797320020440,
+  "p1_trade_utc": "2026-12-15T07:33:40.440Z",
+  "pred_error_abs": 0.0004375868712337416,
+  "pred_error_pct": -0.2735430838493147,
+  "short_is_theoretical": true,
+  "status": "VERIFIED",
+  "symbol": "EDENUSDT",
+  "timing_gap_ms": 566,
+  "trade_id": 15511100,
+  "verified_ms": 1797390293650,
+  "verified_utc": "2026-12-16T03:04:53.650Z"
  }
 ]
