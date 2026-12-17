@@ -12212,5 +12212,109 @@
   "trade_id": 279398788,
   "verified_ms": 1797521256918,
   "verified_utc": "2026-12-17T15:27:36.918Z"
+ },
+ {
+  "abs_pred_error_pct": 0.011692362834336834,
+  "actual_class3": "SIDEWAYS",
+  "actual_direction": "DOWN",
+  "actual_return_pct": -0.023975065931425288,
+  "argmax_class3_correct": true,
+  "brier": 0.24111414658403313,
+  "brier3": 0.2986610823487405,
+  "correct": true,
+  "dir_gross_pct": 0.023975065931425288,
+  "dir_net_pct": -0.22033045965888523,
+  "exchange": "binance",
+  "experiment": "G2_10min",
+  "expiry_ms": 1797537855693,
+  "expiry_utc": "2026-12-17T20:04:15.693Z",
+  "forecast_id": "G10-000046",
+  "in_pi50": true,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.02398081534771279,
+  "p1": 41.7,
+  "p1_trade_ms": 1797537849472,
+  "p1_trade_utc": "2026-12-17T20:04:09.472Z",
+  "path_max_pct": 0.14385039558859614,
+  "path_method": "1m candles inside window + aggTrades for partial edge minutes",
+  "path_min_pct": -0.5034763845600643,
+  "pred_error_abs": 0.004875715301920991,
+  "pred_error_pct": 0.011692362834336834,
+  "short_is_theoretical": true,
+  "status": "VERIFIED",
+  "symbol": "LTCUSDT",
+  "timing_gap_ms": 6221,
+  "touch_results": {
+   "+0.25%": {
+    "brier": 0.19081600365478013,
+    "hit": false,
+    "p": 0.4368249118980969
+   },
+   "+0.5%": {
+    "brier": 0.029797134698755626,
+    "hit": false,
+    "p": 0.17261846569459371
+   },
+   "+1%": {
+    "brier": 0.0028234054475581656,
+    "hit": false,
+    "p": 0.05313572665879489
+   },
+   "-0.25%": {
+    "brier": 0.28212374793627504,
+    "hit": true,
+    "p": 0.4688467754627908
+   },
+   "-0.5%": {
+    "brier": 0.6776843027239507,
+    "hit": true,
+    "p": 0.1767841700234678
+   },
+   "-1%": {
+    "brier": 0.002465257758980066,
+    "hit": false,
+    "p": 0.04965136210598926
+   }
+  },
+  "trade_id": 340570251,
+  "verified_ms": 1797549745225,
+  "verified_utc": "2026-12-17T23:22:25.225Z"
+ },
+ {
+  "abs_pred_error_pct": 0.011698114381464286,
+  "actual_direction": "DOWN",
+  "actual_return_pct": -0.023980815347734996,
+  "brier": 0.24111414575868226,
+  "correct": true,
+  "dir_gross_pct": 0.023980815347734996,
+  "dir_net_pct": -0.2246906373891887,
+  "exchange": "binance",
+  "experiment": "A_10min",
+  "expiry_ms": 1797537864469,
+  "expiry_utc": "2026-12-17T20:04:24.469Z",
+  "forecast_id": "A-000051",
+  "in_pi50": true,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.02398656752220507,
+  "p1": 41.69,
+  "p1_trade_ms": 1797537862411,
+  "p1_trade_utc": "2026-12-17T20:04:22.411Z",
+  "pred_error_abs": 0.0048769438856339775,
+  "pred_error_pct": 0.011698114381464286,
+  "short_is_theoretical": true,
+  "status": "VERIFIED",
+  "symbol": "LTCUSDT",
+  "timing_gap_ms": 2058,
+  "trade_id": 340570253,
+  "verified_ms": 1797549745225,
+  "verified_utc": "2026-12-17T23:22:25.225Z"
  }
 ]
