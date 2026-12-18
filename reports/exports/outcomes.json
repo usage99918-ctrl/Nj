@@ -12727,5 +12727,66 @@
   "trade_id": 273950206,
   "verified_ms": 1797607522313,
   "verified_utc": "2026-12-18T15:25:22.313Z"
+ },
+ {
+  "abs_pred_error_pct": 0.1279619810900856,
+  "actual_class3": "SIDEWAYS",
+  "actual_direction": "DOWN",
+  "actual_return_pct": -0.1365809241975935,
+  "argmax_class3_correct": true,
+  "brier": 0.280440817270551,
+  "brier3": 0.11393313811177602,
+  "correct": true,
+  "dir_gross_pct": 0.1365809241975935,
+  "dir_net_pct": -0.12089193235276115,
+  "exchange": "binance",
+  "experiment": "G2_5min",
+  "expiry_ms": 1797607836828,
+  "expiry_utc": "2026-12-18T15:30:36.828Z",
+  "forecast_id": "G5-000043",
+  "in_pi50": true,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.13676772281741023,
+  "p1": 438.7,
+  "p1_trade_ms": 1797607836650,
+  "p1_trade_utc": "2026-12-18T15:30:36.650Z",
+  "path_max_pct": 0.13658092419757129,
+  "path_method": "1m candles inside window + aggTrades for partial edge minutes",
+  "path_min_pct": -0.18210789893011725,
+  "pred_error_abs": 0.5613692110422335,
+  "pred_error_pct": 0.1279619810900856,
+  "short_is_theoretical": true,
+  "status": "VERIFIED",
+  "symbol": "BNBUSDT",
+  "timing_gap_ms": 178,
+  "touch_results": {
+   "+0.25%": {
+    "brier": 0.07867031692390344,
+    "hit": false,
+    "p": 0.2804822934231383
+   },
+   "+0.5%": {
+    "brier": 0.005558514882988073,
+    "hit": false,
+    "p": 0.07455544837896204
+   },
+   "-0.25%": {
+    "brier": 0.10172963788161986,
+    "hit": false,
+    "p": 0.3189508392865895
+   },
+   "-0.5%": {
+    "brier": 0.006216928763457395,
+    "hit": false,
+    "p": 0.07884750321638216
+   }
+  },
+  "trade_id": 886273797,
+  "verified_ms": 1797623849276,
+  "verified_utc": "2026-12-18T19:57:29.276Z"
  }
 ]
