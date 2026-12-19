@@ -12963,5 +12963,180 @@
   "trade_id": 740326159,
   "verified_ms": 1797668644133,
   "verified_utc": "2026-12-19T08:24:04.133Z"
+ },
+ {
+  "abs_pred_error_pct": 0.3516854979833228,
+  "actual_class3": "DOWN",
+  "actual_direction": "DOWN",
+  "actual_return_pct": -0.4040156709108733,
+  "argmax_class3_correct": true,
+  "brier": 0.24004488791330056,
+  "brier3": 0.5287890992860702,
+  "correct": true,
+  "dir_gross_pct": 0.4040156709108733,
+  "dir_net_pct": -0.051386610695844805,
+  "exchange": "binance",
+  "experiment": "G2_10min",
+  "expiry_ms": 1797669259480,
+  "expiry_utc": "2026-12-19T08:34:19.480Z",
+  "forecast_id": "G10-000050",
+  "in_pi50": true,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.40565457897971946,
+  "p1": 0.08135,
+  "p1_trade_ms": 1797669258272,
+  "p1_trade_utc": "2026-12-19T08:34:18.272Z",
+  "path_max_pct": 0.5264446620959928,
+  "path_method": "1m candles inside window + aggTrades for partial edge minutes",
+  "path_min_pct": -0.8814887365328095,
+  "pred_error_abs": 0.00028609615260942467,
+  "pred_error_pct": 0.3516854979833228,
+  "short_is_theoretical": true,
+  "status": "VERIFIED",
+  "symbol": "EDENUSDT",
+  "timing_gap_ms": 1208,
+  "touch_results": {
+   "+0.25%": {
+    "brier": 0.006570963048794403,
+    "hit": true,
+    "p": 0.9189385230285408
+   },
+   "+0.5%": {
+    "brier": 0.06098966838241974,
+    "hit": true,
+    "p": 0.7530391359295572
+   },
+   "+1%": {
+    "brier": 0.20304259198866212,
+    "hit": false,
+    "p": 0.4506024766783491
+   },
+   "-0.25%": {
+    "brier": 0.0035056733717079907,
+    "hit": true,
+    "p": 0.9407912728416833
+   },
+   "-0.5%": {
+    "brier": 0.04223889889845868,
+    "hit": true,
+    "p": 0.794478957528776
+   },
+   "-1%": {
+    "brier": 0.23489605689137288,
+    "hit": false,
+    "p": 0.48466076475342307
+   }
+  },
+  "trade_id": 17034405,
+  "verified_ms": 1797690511804,
+  "verified_utc": "2026-12-19T14:28:31.804Z"
+ },
+ {
+  "abs_pred_error_pct": 0.20425403090020833,
+  "actual_direction": "DOWN",
+  "actual_return_pct": -0.25747915644922514,
+  "brier": 0.24004488709505045,
+  "correct": true,
+  "dir_gross_pct": 0.25747915644922514,
+  "dir_net_pct": -0.21846403376479573,
+  "exchange": "binance",
+  "experiment": "A_10min",
+  "expiry_ms": 1797669268091,
+  "expiry_utc": "2026-12-19T08:34:28.091Z",
+  "forecast_id": "A-000055",
+  "in_pi50": true,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.25814382298707805,
+  "p1": 0.08135,
+  "p1_trade_ms": 1797669263550,
+  "p1_trade_utc": "2026-12-19T08:34:23.550Z",
+  "pred_error_abs": 0.0001661606541373123,
+  "pred_error_pct": 0.20425403090020833,
+  "short_is_theoretical": true,
+  "status": "VERIFIED",
+  "symbol": "EDENUSDT",
+  "timing_gap_ms": 4541,
+  "trade_id": 17034411,
+  "verified_ms": 1797690511804,
+  "verified_utc": "2026-12-19T14:28:31.804Z"
+ },
+ {
+  "abs_pred_error_pct": 1.0567231012204026,
+  "actual_class3": "DOWN",
+  "actual_direction": "DOWN",
+  "actual_return_pct": -1.064001289698524,
+  "argmax_class3_correct": true,
+  "brier": 0.23030973225979529,
+  "brier3": 0.6254619375059661,
+  "correct": true,
+  "dir_gross_pct": 1.064001289698524,
+  "dir_net_pct": 0.8198761586818364,
+  "exchange": "binance",
+  "experiment": "G2_240min",
+  "expiry_ms": 1797683060676,
+  "expiry_utc": "2026-12-19T12:24:20.676Z",
+  "forecast_id": "G240-000017",
+  "in_pi50": false,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 1.0754440280267064,
+  "p1": 0.6137,
+  "p1_trade_ms": 1797683060192,
+  "p1_trade_utc": "2026-12-19T12:24:20.192Z",
+  "path_max_pct": 0.7415766564565551,
+  "path_method": "1m candles inside window + aggTrades for partial edge minutes",
+  "path_min_pct": -1.1607286796711191,
+  "pred_error_abs": 0.006485109672189626,
+  "pred_error_pct": 1.0567231012204026,
+  "short_is_theoretical": true,
+  "status": "VERIFIED",
+  "symbol": "SUIUSDT",
+  "timing_gap_ms": 484,
+  "touch_results": {
+   "+1%": {
+    "brier": 0.1464535887552813,
+    "hit": false,
+    "p": 0.3826925512147856
+   },
+   "+2%": {
+    "brier": 0.021102585374246707,
+    "hit": false,
+    "p": 0.14526728941591327
+   },
+   "+5%": {
+    "brier": 0.0008882162066519311,
+    "hit": false,
+    "p": 0.029802956340805035
+   },
+   "-1%": {
+    "brier": 0.3706630788705669,
+    "hit": true,
+    "p": 0.3911789434730703
+   },
+   "-2%": {
+    "brier": 0.018082517012198384,
+    "hit": false,
+    "p": 0.13447124976067704
+   },
+   "-5%": {
+    "brier": 0.0005398084851588571,
+    "hit": false,
+    "p": 0.023233778968537535
+   }
+  },
+  "trade_id": 279513172,
+  "verified_ms": 1797690511804,
+  "verified_utc": "2026-12-19T14:28:31.804Z"
  }
 ]
