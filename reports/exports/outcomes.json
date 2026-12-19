@@ -12892,5 +12892,76 @@
   "trade_id": 93727926,
   "verified_ms": 1797647302548,
   "verified_utc": "2026-12-19T02:28:22.548Z"
+ },
+ {
+  "abs_pred_error_pct": 4.69820444999235,
+  "actual_class3": "UP",
+  "actual_direction": "UP",
+  "actual_return_pct": 4.001574389923901,
+  "argmax_class3_correct": false,
+  "brier": 0.2794556490674678,
+  "brier3": 0.9510616224945361,
+  "correct": false,
+  "dir_gross_pct": -4.001574389923901,
+  "dir_net_pct": -4.282696888447619,
+  "exchange": "binance",
+  "experiment": "G2_1440min",
+  "expiry_ms": 1797647832695,
+  "expiry_utc": "2026-12-19T02:37:12.695Z",
+  "forecast_id": "G1440-000012",
+  "in_pi50": false,
+  "in_pi80": false,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 3.847609436104449,
+  "p1": 0.7927,
+  "p1_trade_ms": 1797647832504,
+  "p1_trade_utc": "2026-12-19T02:37:12.504Z",
+  "path_max_pct": 4.263972710574659,
+  "path_method": "1m candles inside window + aggTrades for partial edge minutes",
+  "path_min_pct": -1.8236683285226984,
+  "pred_error_abs": 0.03724266667508935,
+  "pred_error_pct": -4.69820444999235,
+  "short_is_theoretical": true,
+  "status": "VERIFIED",
+  "symbol": "XRPUSDT",
+  "timing_gap_ms": 191,
+  "touch_results": {
+   "+10%": {
+    "brier": 0.002540799650898137,
+    "hit": false,
+    "p": 0.050406345343598724
+   },
+   "+2%": {
+    "brier": 0.25160767107240106,
+    "hit": true,
+    "p": 0.4983949052567338
+   },
+   "+5%": {
+    "brier": 0.024919198940066504,
+    "hit": false,
+    "p": 0.15785816082821472
+   },
+   "-10%": {
+    "brier": 0.0034230570849652234,
+    "hit": false,
+    "p": 0.05850689775543755
+   },
+   "-2%": {
+    "brier": 0.4020291492195014,
+    "hit": false,
+    "p": 0.6340576860345606
+   },
+   "-5%": {
+    "brier": 0.04271787049533052,
+    "hit": false,
+    "p": 0.20668301936862282
+   }
+  },
+  "trade_id": 740326159,
+  "verified_ms": 1797668644133,
+  "verified_utc": "2026-12-19T08:24:04.133Z"
  }
 ]
