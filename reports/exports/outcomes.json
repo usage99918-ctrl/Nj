@@ -12788,5 +12788,109 @@
   "trade_id": 886273797,
   "verified_ms": 1797623849276,
   "verified_utc": "2026-12-18T19:57:29.276Z"
+ },
+ {
+  "abs_pred_error_pct": 0.03209005234913187,
+  "actual_class3": "SIDEWAYS",
+  "actual_direction": "UP",
+  "actual_return_pct": 0.03557452863749422,
+  "argmax_class3_correct": true,
+  "brier": 0.2345190259689997,
+  "brier3": 0.0005009966738466028,
+  "correct": true,
+  "dir_gross_pct": 0.03557452863749422,
+  "dir_net_pct": -0.2200063288611676,
+  "exchange": "binance",
+  "experiment": "G2_10min",
+  "expiry_ms": 1797636902914,
+  "expiry_utc": "2026-12-18T23:35:02.914Z",
+  "forecast_id": "G10-000049",
+  "in_pi50": true,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.035561877667134034,
+  "p1": 0.2812,
+  "p1_trade_ms": 1797636901208,
+  "p1_trade_utc": "2026-12-18T23:35:01.208Z",
+  "path_max_pct": 0.03557452863749422,
+  "path_method": "1m candles inside window + aggTrades for partial edge minutes",
+  "path_min_pct": -0.03557452863749422,
+  "pred_error_abs": 9.023722720574723e-05,
+  "pred_error_pct": -0.03209005234913187,
+  "short_is_theoretical": false,
+  "status": "VERIFIED",
+  "symbol": "TRXUSDT",
+  "timing_gap_ms": 1706,
+  "touch_results": {
+   "+0.25%": {
+    "brier": 0.0014638804535580677,
+    "hit": false,
+    "p": 0.038260690709369945
+   },
+   "+0.5%": {
+    "brier": 0.00011209355957812674,
+    "hit": false,
+    "p": 0.01058742459610111
+   },
+   "+1%": {
+    "brier": 8.236909690352162e-06,
+    "hit": false,
+    "p": 0.002870001688214166
+   },
+   "-0.25%": {
+    "brier": 0.0009468819955664675,
+    "hit": false,
+    "p": 0.030771447732702916
+   },
+   "-0.5%": {
+    "brier": 5.874858165904771e-05,
+    "hit": false,
+    "p": 0.007664762335457487
+   },
+   "-1%": {
+    "brier": 3.517928362123829e-06,
+    "hit": false,
+    "p": 0.001875614129325067
+   }
+  },
+  "trade_id": 273257929,
+  "verified_ms": 1797647302548,
+  "verified_utc": "2026-12-19T02:28:22.548Z"
+ },
+ {
+  "abs_pred_error_pct": 0.10262704832477709,
+  "actual_direction": "DOWN",
+  "actual_return_pct": -0.07993605115906854,
+  "brier": 0.26056886517722133,
+  "correct": false,
+  "dir_gross_pct": -0.07993605115906854,
+  "dir_net_pct": -0.5181716876793694,
+  "exchange": "binance",
+  "experiment": "A_10min",
+  "expiry_ms": 1797636909443,
+  "expiry_utc": "2026-12-18T23:35:09.443Z",
+  "forecast_id": "A-000054",
+  "in_pi50": true,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.07999999999999119,
+  "p1": 2.5,
+  "p1_trade_ms": 1797636869644,
+  "p1_trade_utc": "2026-12-18T23:34:29.644Z",
+  "pred_error_abs": 0.0025656762081194273,
+  "pred_error_pct": 0.10262704832477709,
+  "short_is_theoretical": false,
+  "status": "VERIFIED",
+  "symbol": "EGLDUSDT",
+  "timing_gap_ms": 39799,
+  "trade_id": 93727926,
+  "verified_ms": 1797647302548,
+  "verified_utc": "2026-12-19T02:28:22.548Z"
  }
 ]
