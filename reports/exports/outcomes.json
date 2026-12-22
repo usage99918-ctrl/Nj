@@ -14592,5 +14592,109 @@
   "trade_id": 305096811,
   "verified_ms": 1797940670580,
   "verified_utc": "2026-12-22T11:57:50.580Z"
+ },
+ {
+  "abs_pred_error_pct": 0.3256780747211474,
+  "actual_class3": "UP",
+  "actual_direction": "UP",
+  "actual_return_pct": 0.27122641509431666,
+  "argmax_class3_correct": false,
+  "brier": 0.25803874104987023,
+  "brier3": 0.5598644376786026,
+  "correct": false,
+  "dir_gross_pct": -0.27122641509431666,
+  "dir_net_pct": -1.3446919796585608,
+  "exchange": "binance",
+  "experiment": "G2_10min",
+  "expiry_ms": 1797966267931,
+  "expiry_utc": "2026-12-22T19:04:27.931Z",
+  "forecast_id": "G10-000055",
+  "in_pi50": true,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.27049276725860105,
+  "p1": 0.25509,
+  "p1_trade_ms": 1797966262106,
+  "p1_trade_utc": "2026-12-22T19:04:22.106Z",
+  "path_max_pct": 1.886792452830166,
+  "path_method": "1m candles inside window + aggTrades for partial edge minutes",
+  "path_min_pct": -0.5817610062893275,
+  "pred_error_abs": 0.0008307722008061846,
+  "pred_error_pct": -0.3256780747211474,
+  "short_is_theoretical": true,
+  "status": "VERIFIED",
+  "symbol": "INITUSDT",
+  "timing_gap_ms": 5825,
+  "touch_results": {
+   "+0.25%": {
+    "brier": 0.003908693671284434,
+    "hit": true,
+    "p": 0.9374804536861916
+   },
+   "+0.5%": {
+    "brier": 0.03947198883103531,
+    "hit": true,
+    "p": 0.8013244130975441
+   },
+   "+1%": {
+    "brier": 0.23005848535954038,
+    "hit": true,
+    "p": 0.5203558763421151
+   },
+   "-0.25%": {
+    "brier": 0.002004316864398697,
+    "hit": true,
+    "p": 0.9552304024543586
+   },
+   "-0.5%": {
+    "brier": 0.026091018003094015,
+    "hit": true,
+    "p": 0.8384728567605617
+   },
+   "-1%": {
+    "brier": 0.31145914540301245,
+    "hit": false,
+    "p": 0.5580852492254319
+   }
+  },
+  "trade_id": 33089247,
+  "verified_ms": 1797982852013,
+  "verified_utc": "2026-12-22T23:40:52.013Z"
+ },
+ {
+  "abs_pred_error_pct": 0.46438954710897873,
+  "actual_direction": "UP",
+  "actual_return_pct": 0.40931989924435364,
+  "brier": 0.2585398283542326,
+  "correct": false,
+  "dir_gross_pct": -0.40931989924435364,
+  "dir_net_pct": -1.4709575046212928,
+  "exchange": "binance",
+  "experiment": "A_10min",
+  "expiry_ms": 1797966276634,
+  "expiry_utc": "2026-12-22T19:04:36.634Z",
+  "forecast_id": "A-000060",
+  "in_pi50": true,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.40765130134839955,
+  "p1": 0.25512,
+  "p1_trade_ms": 1797966276451,
+  "p1_trade_utc": "2026-12-22T19:04:36.451Z",
+  "pred_error_abs": 0.0011847506125844398,
+  "pred_error_pct": -0.46438954710897873,
+  "short_is_theoretical": true,
+  "status": "VERIFIED",
+  "symbol": "INITUSDT",
+  "timing_gap_ms": 183,
+  "trade_id": 33089273,
+  "verified_ms": 1797982852013,
+  "verified_utc": "2026-12-22T23:40:52.013Z"
  }
 ]
