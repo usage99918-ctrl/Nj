@@ -17693,5 +17693,170 @@
   "trade_id": 273556781,
   "verified_ms": 1798383983380,
   "verified_utc": "2026-12-27T15:06:23.380Z"
+ },
+ {
+  "abs_pred_error_pct": 0.006556817291036854,
+  "actual_class3": "SIDEWAYS",
+  "actual_direction": "FLAT",
+  "actual_return_pct": 0.0,
+  "argmax_class3_correct": true,
+  "brier": 0.2501617922231439,
+  "brier3": 0.00011823098045583242,
+  "correct": false,
+  "dir_gross_pct": -0.0,
+  "dir_net_pct": -0.25496743228350643,
+  "exchange": "binance",
+  "experiment": "G2_5min",
+  "expiry_ms": 1798384296799,
+  "expiry_utc": "2026-12-27T15:11:36.799Z",
+  "forecast_id": "G5-000056",
+  "in_pi50": true,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.0,
+  "p1": 0.2874,
+  "p1_trade_ms": 1798384293748,
+  "p1_trade_utc": "2026-12-27T15:11:33.748Z",
+  "path_max_pct": 0.0,
+  "path_method": "1m candles inside window + aggTrades for partial edge minutes",
+  "path_min_pct": -0.03479471120388933,
+  "pred_error_abs": 1.8844292894448778e-05,
+  "pred_error_pct": -0.006556817291036854,
+  "short_is_theoretical": true,
+  "status": "VERIFIED",
+  "symbol": "TRXUSDT",
+  "timing_gap_ms": 3051,
+  "touch_results": {
+   "+0.25%": {
+    "brier": 4.04669300339226e-05,
+    "hit": false,
+    "p": 0.006361362278154153
+   },
+   "+0.5%": {
+    "brier": 1.7459222574149486e-06,
+    "hit": false,
+    "p": 0.0013213335148307367
+   },
+   "-0.25%": {
+    "brier": 8.272510001827664e-05,
+    "hit": false,
+    "p": 0.00909533396958444
+   },
+   "-0.5%": {
+    "brier": 2.8050450960815315e-06,
+    "hit": false,
+    "p": 0.0016748268854068266
+   }
+  },
+  "trade_id": 273567095,
+  "verified_ms": 1798400461912,
+  "verified_utc": "2026-12-27T19:41:01.912Z"
+ },
+ {
+  "abs_pred_error_pct": 0.7297383010457903,
+  "actual_class3": "UP",
+  "actual_direction": "UP",
+  "actual_return_pct": 0.7419620774938185,
+  "argmax_class3_correct": false,
+  "brier": 0.21373327235826475,
+  "brier3": 0.5493022861339044,
+  "correct": true,
+  "dir_gross_pct": 0.7419620774938185,
+  "dir_net_pct": 0.4729968450803092,
+  "exchange": "binance",
+  "experiment": "G2_60min",
+  "expiry_ms": 1798387597966,
+  "expiry_utc": "2026-12-27T16:06:37.966Z",
+  "forecast_id": "G60-000024",
+  "in_pi50": true,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.7364975450081857,
+  "p1": 0.0611,
+  "p1_trade_ms": 1798387593397,
+  "p1_trade_utc": "2026-12-27T16:06:33.397Z",
+  "path_max_pct": 1.0552349546578688,
+  "path_method": "1m candles inside window + aggTrades for partial edge minutes",
+  "path_min_pct": -0.3957131079967091,
+  "pred_error_abs": 0.0004458701019389791,
+  "pred_error_pct": -0.7297383010457903,
+  "short_is_theoretical": false,
+  "status": "VERIFIED",
+  "symbol": "STRKUSDT",
+  "timing_gap_ms": 4569,
+  "touch_results": {
+   "+0.5%": {
+    "brier": 0.03150492342143772,
+    "hit": true,
+    "p": 0.8225037368803565
+   },
+   "+1%": {
+    "brier": 0.20510312088378652,
+    "hit": true,
+    "p": 0.5471168794448323
+   },
+   "+2%": {
+    "brier": 0.0573668783855384,
+    "hit": false,
+    "p": 0.23951383756588762
+   },
+   "-0.5%": {
+    "brier": 0.6831027841124202,
+    "hit": false,
+    "p": 0.8265003231169484
+   },
+   "-1%": {
+    "brier": 0.30605197785568505,
+    "hit": false,
+    "p": 0.5532196470261022
+   },
+   "-2%": {
+    "brier": 0.059286604053144634,
+    "hit": false,
+    "p": 0.24348840640396954
+   }
+  },
+  "trade_id": 44806653,
+  "verified_ms": 1798400461912,
+  "verified_utc": "2026-12-27T19:41:01.912Z"
+ },
+ {
+  "abs_pred_error_pct": 0.713488462463352,
+  "actual_direction": "UP",
+  "actual_return_pct": 0.7254740313272778,
+  "brier": 0.21373327239470777,
+  "correct": true,
+  "dir_gross_pct": 0.7254740313272778,
+  "dir_net_pct": 0.454529690311878,
+  "exchange": "binance",
+  "experiment": "B_60min",
+  "expiry_ms": 1798387603147,
+  "expiry_utc": "2026-12-27T16:06:43.147Z",
+  "forecast_id": "B-000025",
+  "in_pi50": true,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.7202488132263762,
+  "p1": 0.06109,
+  "p1_trade_ms": 1798387601942,
+  "p1_trade_utc": "2026-12-27T16:06:41.942Z",
+  "pred_error_abs": 0.0004358701017188604,
+  "pred_error_pct": -0.713488462463352,
+  "short_is_theoretical": false,
+  "status": "VERIFIED",
+  "symbol": "STRKUSDT",
+  "timing_gap_ms": 1205,
+  "trade_id": 44806654,
+  "verified_ms": 1798400461912,
+  "verified_utc": "2026-12-27T19:41:01.912Z"
  }
 ]
