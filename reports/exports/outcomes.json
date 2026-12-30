@@ -19185,5 +19185,109 @@
   "trade_id": 887457495,
   "verified_ms": 1798574043287,
   "verified_utc": "2026-12-29T19:54:03.287Z"
+ },
+ {
+  "abs_pred_error_pct": 0.41874504518966127,
+  "actual_class3": "UP",
+  "actual_direction": "UP",
+  "actual_return_pct": 0.4042288557214002,
+  "argmax_class3_correct": false,
+  "brier": 0.25703139030217537,
+  "brier3": 0.7602853419458485,
+  "correct": false,
+  "dir_gross_pct": -0.4042288557214002,
+  "dir_net_pct": -0.6951654168406461,
+  "exchange": "binance",
+  "experiment": "G2_10min",
+  "expiry_ms": 1798574660520,
+  "expiry_utc": "2026-12-29T20:04:20.520Z",
+  "forecast_id": "G10-000070",
+  "in_pi50": false,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.40260142458965475,
+  "p1": 0.003229,
+  "p1_trade_ms": 1798574647134,
+  "p1_trade_utc": "2026-12-29T20:04:07.134Z",
+  "path_max_pct": 0.6218905472636926,
+  "path_method": "1m candles inside window + aggTrades for partial edge minutes",
+  "path_min_pct": 0.0,
+  "pred_error_abs": 1.352127750917434e-05,
+  "pred_error_pct": -0.41874504518966127,
+  "short_is_theoretical": true,
+  "status": "VERIFIED",
+  "symbol": "PENGUUSDT",
+  "timing_gap_ms": 13386,
+  "touch_results": {
+   "+0.25%": {
+    "brier": 0.14282077195712423,
+    "hit": true,
+    "p": 0.6220836442317901
+   },
+   "+0.5%": {
+    "brier": 0.4804082694194398,
+    "hit": true,
+    "p": 0.30688509652479706
+   },
+   "+1%": {
+    "brier": 0.011325133065446542,
+    "hit": false,
+    "p": 0.10641960846313306
+   },
+   "-0.25%": {
+    "brier": 0.4403090956526128,
+    "hit": false,
+    "p": 0.6635579067817765
+   },
+   "-0.5%": {
+    "brier": 0.10513581198468366,
+    "hit": false,
+    "p": 0.32424652964169665
+   },
+   "-1%": {
+    "brier": 0.010927227979810475,
+    "hit": false,
+    "p": 0.10453338213130997
+   }
+  },
+  "trade_id": 130264355,
+  "verified_ms": 1798593188872,
+  "verified_utc": "2026-12-30T01:13:08.872Z"
+ },
+ {
+  "abs_pred_error_pct": 0.38870384395905955,
+  "actual_direction": "UP",
+  "actual_return_pct": 0.3730183400683984,
+  "brier": 0.2579412870783232,
+  "correct": false,
+  "dir_gross_pct": -0.3730183400683984,
+  "dir_net_pct": -0.6916965682885333,
+  "exchange": "binance",
+  "experiment": "A_10min",
+  "expiry_ms": 1798574667962,
+  "expiry_utc": "2026-12-29T20:04:27.962Z",
+  "forecast_id": "A-000075",
+  "in_pi50": false,
+  "in_pi80": true,
+  "long_gross_pct": 0.0,
+  "long_net_pct": 0.0,
+  "long_taken": false,
+  "method": "aggTrade at/before expiry (<= 60s)",
+  "no_change_error_pct": 0.3716320842366172,
+  "p1": 0.003229,
+  "p1_trade_ms": 1798574647134,
+  "p1_trade_utc": "2026-12-29T20:04:07.134Z",
+  "pred_error_abs": 1.2551247121437865e-05,
+  "pred_error_pct": -0.38870384395905955,
+  "short_is_theoretical": true,
+  "status": "VERIFIED",
+  "symbol": "PENGUUSDT",
+  "timing_gap_ms": 20828,
+  "trade_id": 130264355,
+  "verified_ms": 1798593188872,
+  "verified_utc": "2026-12-30T01:13:08.872Z"
  }
 ]
