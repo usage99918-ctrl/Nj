@@ -1,13 +1,13 @@
 {
- "generated_utc": "2027-01-01T11:29:11.977Z",
+ "generated_utc": "2027-01-01T18:59:35.070Z",
  "forward": {
   "A": {
    "experiment": "A_10min",
    "forecasts": 79,
-   "gaps": 5287,
+   "gaps": 5332,
    "gap_reasons": {
-    "no forecast in slot window": 5226,
-    "slot start missed by > 5 min": 61
+    "no forecast in slot window": 5270,
+    "slot start missed by > 5 min": 62
    },
    "status_counts": {
     "VERIFIED": 79
@@ -326,10 +326,10 @@
   "B": {
    "experiment": "B_60min",
    "forecasts": 31,
-   "gaps": 864,
+   "gaps": 871,
    "gap_reasons": {
-    "slot start missed by > 20 min": 93,
-    "no forecast in slot window": 771
+    "slot start missed by > 20 min": 94,
+    "no forecast in slot window": 777
    },
    "status_counts": {
     "VERIFIED": 31
@@ -408,7 +408,7 @@
    },
    "gross_direction_return": {
     "mean_bps": 62.23351418785745,
-    "t_stat": 0.9036029303168759,
+    "t_stat": 0.9036029303168758,
     "p_gt_0": 0.1831029934599102
    },
    "benchmarks_accuracy": {
@@ -603,10 +603,10 @@
   "G5": {
    "experiment": "G2_5min",
    "forecasts": 63,
-   "gaps": 10653,
+   "gaps": 10743,
    "gap_reasons": {
-    "no forecast in slot window": 10580,
-    "slot start missed by > 2 min": 73
+    "no forecast in slot window": 10669,
+    "slot start missed by > 2 min": 74
    },
    "status_counts": {
     "VERIFIED": 63
@@ -952,10 +952,10 @@
   "G10": {
    "experiment": "G2_10min",
    "forecasts": 74,
-   "gaps": 5286,
+   "gaps": 5331,
    "gap_reasons": {
-    "no forecast in slot window": 5225,
-    "slot start missed by > 5 min": 61
+    "no forecast in slot window": 5269,
+    "slot start missed by > 5 min": 62
    },
    "status_counts": {
     "VERIFIED": 74
@@ -1328,10 +1328,10 @@
   "G60": {
    "experiment": "G2_60min",
    "forecasts": 30,
-   "gaps": 864,
+   "gaps": 871,
    "gap_reasons": {
-    "slot start missed by > 20 min": 93,
-    "no forecast in slot window": 771
+    "slot start missed by > 20 min": 94,
+    "no forecast in slot window": 777
    },
    "status_counts": {
     "VERIFIED": 30
@@ -1639,10 +1639,10 @@
   "G240": {
    "experiment": "G2_240min",
    "forecasts": 26,
-   "gaps": 197,
+   "gaps": 199,
    "gap_reasons": {
-    "no forecast in slot window": 108,
-    "slot start missed by > 60 min": 89
+    "no forecast in slot window": 109,
+    "slot start missed by > 60 min": 90
    },
    "status_counts": {
     "VERIFIED": 26
@@ -1721,7 +1721,7 @@
    },
    "gross_direction_return": {
     "mean_bps": 37.72333085296376,
-    "t_stat": 0.8810672984226219,
+    "t_stat": 0.8810672984226221,
     "p_gt_0": 0.18914069786041576
    },
    "benchmarks_accuracy": {
@@ -2255,10 +2255,10 @@
   "KXB0": {
    "experiment": "KX_BTC_without",
    "forecasts": 19,
-   "gaps": 3553,
+   "gaps": 3583,
    "gap_reasons": {
-    "no forecast in slot window": 3447,
-    "slot start missed by > 5 min": 106
+    "no forecast in slot window": 3476,
+    "slot start missed by > 5 min": 107
    },
    "status_counts": {
     "VERIFIED": 19
@@ -2337,8 +2337,8 @@
    },
    "gross_direction_return": {
     "mean_bps": 2.9723056017022813,
-    "t_stat": 0.39804536325737727,
-    "p_gt_0": 0.3452983737547737
+    "t_stat": 0.3980453632573772,
+    "p_gt_0": 0.3452983737547738
    },
    "benchmarks_accuracy": {
     "random_direction(seeded)": {
@@ -2397,10 +2397,10 @@
   "KXB1": {
    "experiment": "KX_BTC_with",
    "forecasts": 19,
-   "gaps": 3553,
+   "gaps": 3583,
    "gap_reasons": {
-    "no forecast in slot window": 3447,
-    "slot start missed by > 5 min": 106
+    "no forecast in slot window": 3476,
+    "slot start missed by > 5 min": 107
    },
    "status_counts": {
     "VERIFIED": 19
@@ -2479,8 +2479,8 @@
    },
    "gross_direction_return": {
     "mean_bps": 2.9723056017022813,
-    "t_stat": 0.39804536325737727,
-    "p_gt_0": 0.3452983737547737
+    "t_stat": 0.3980453632573772,
+    "p_gt_0": 0.3452983737547738
    },
    "benchmarks_accuracy": {
     "random_direction(seeded)": {
@@ -2539,10 +2539,10 @@
   "KXE0": {
    "experiment": "KX_ETH_without",
    "forecasts": 19,
-   "gaps": 3553,
+   "gaps": 3583,
    "gap_reasons": {
-    "no forecast in slot window": 3447,
-    "slot start missed by > 5 min": 106
+    "no forecast in slot window": 3476,
+    "slot start missed by > 5 min": 107
    },
    "status_counts": {
     "VERIFIED": 19
@@ -2688,10 +2688,10 @@
   "KXE1": {
    "experiment": "KX_ETH_with",
    "forecasts": 19,
-   "gaps": 3553,
+   "gaps": 3583,
    "gap_reasons": {
-    "no forecast in slot window": 3447,
-    "slot start missed by > 5 min": 106
+    "no forecast in slot window": 3476,
+    "slot start missed by > 5 min": 107
    },
    "status_counts": {
     "VERIFIED": 19
