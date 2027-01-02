@@ -1,20 +1,21 @@
 {
- "generated_utc": "2027-01-01T18:59:35.070Z",
+ "generated_utc": "2027-01-02T00:34:08.723Z",
  "forward": {
   "A": {
    "experiment": "A_10min",
-   "forecasts": 79,
-   "gaps": 5332,
+   "forecasts": 80,
+   "gaps": 5365,
    "gap_reasons": {
-    "no forecast in slot window": 5270,
+    "no forecast in slot window": 5303,
     "slot start missed by > 5 min": 62
    },
    "status_counts": {
-    "VERIFIED": 79
+    "VERIFIED": 79,
+    "PENDING": 1
    },
    "scored": 79,
    "first_forecast_utc": "2026-11-25T05:13:02.956Z",
-   "last_forecast_utc": "2026-12-31T02:12:01.013Z",
+   "last_forecast_utc": "2027-01-02T00:33:55.401Z",
    "model_versions": [
     "A_10min-v1-lgbm_reg_huber"
    ],
@@ -326,10 +327,10 @@
   "B": {
    "experiment": "B_60min",
    "forecasts": 31,
-   "gaps": 871,
+   "gaps": 877,
    "gap_reasons": {
-    "slot start missed by > 20 min": 94,
-    "no forecast in slot window": 777
+    "slot start missed by > 20 min": 95,
+    "no forecast in slot window": 782
    },
    "status_counts": {
     "VERIFIED": 31
@@ -408,7 +409,7 @@
    },
    "gross_direction_return": {
     "mean_bps": 62.23351418785745,
-    "t_stat": 0.9036029303168758,
+    "t_stat": 0.9036029303168759,
     "p_gt_0": 0.1831029934599102
    },
    "benchmarks_accuracy": {
@@ -603,10 +604,10 @@
   "G5": {
    "experiment": "G2_5min",
    "forecasts": 63,
-   "gaps": 10743,
+   "gaps": 10810,
    "gap_reasons": {
-    "no forecast in slot window": 10669,
-    "slot start missed by > 2 min": 74
+    "no forecast in slot window": 10735,
+    "slot start missed by > 2 min": 75
    },
    "status_counts": {
     "VERIFIED": 63
@@ -951,18 +952,19 @@
   },
   "G10": {
    "experiment": "G2_10min",
-   "forecasts": 74,
-   "gaps": 5331,
+   "forecasts": 75,
+   "gaps": 5364,
    "gap_reasons": {
-    "no forecast in slot window": 5269,
+    "no forecast in slot window": 5302,
     "slot start missed by > 5 min": 62
    },
    "status_counts": {
-    "VERIFIED": 74
+    "VERIFIED": 74,
+    "PENDING": 1
    },
    "scored": 74,
    "first_forecast_utc": "2026-11-25T06:10:14.681Z",
-   "last_forecast_utc": "2026-12-31T02:11:52.960Z",
+   "last_forecast_utc": "2027-01-02T00:33:47.514Z",
    "model_versions": [
     "G2_10min-v1-lgbm_reg_huber"
    ],
@@ -1328,10 +1330,10 @@
   "G60": {
    "experiment": "G2_60min",
    "forecasts": 30,
-   "gaps": 871,
+   "gaps": 877,
    "gap_reasons": {
-    "slot start missed by > 20 min": 94,
-    "no forecast in slot window": 777
+    "slot start missed by > 20 min": 95,
+    "no forecast in slot window": 782
    },
    "status_counts": {
     "VERIFIED": 30
@@ -1638,18 +1640,19 @@
   },
   "G240": {
    "experiment": "G2_240min",
-   "forecasts": 26,
-   "gaps": 199,
+   "forecasts": 27,
+   "gaps": 200,
    "gap_reasons": {
-    "no forecast in slot window": 109,
+    "no forecast in slot window": 110,
     "slot start missed by > 60 min": 90
    },
    "status_counts": {
-    "VERIFIED": 26
+    "VERIFIED": 26,
+    "PENDING": 1
    },
    "scored": 26,
    "first_forecast_utc": "2026-11-25T08:25:19.168Z",
-   "last_forecast_utc": "2026-12-30T08:01:23.844Z",
+   "last_forecast_utc": "2027-01-02T00:33:48.681Z",
    "model_versions": [
     "G2_240min-v1-rv_rev_10"
    ],
@@ -1721,7 +1724,7 @@
    },
    "gross_direction_return": {
     "mean_bps": 37.72333085296376,
-    "t_stat": 0.8810672984226221,
+    "t_stat": 0.8810672984226219,
     "p_gt_0": 0.18914069786041576
    },
    "benchmarks_accuracy": {
@@ -1959,17 +1962,18 @@
   },
   "G1440": {
    "experiment": "G2_1440min",
-   "forecasts": 22,
+   "forecasts": 23,
    "gaps": 14,
    "gap_reasons": {
     "slot start missed by > 180 min": 14
    },
    "status_counts": {
-    "VERIFIED": 22
+    "VERIFIED": 22,
+    "PENDING": 1
    },
    "scored": 22,
    "first_forecast_utc": "2026-11-27T00:01:40.139Z",
-   "last_forecast_utc": "2026-12-31T02:11:54.994Z",
+   "last_forecast_utc": "2027-01-02T00:33:49.427Z",
    "model_versions": [
     "G2_1440min-v1-quiet_drift"
    ],
@@ -2254,18 +2258,19 @@
   },
   "KXB0": {
    "experiment": "KX_BTC_without",
-   "forecasts": 19,
-   "gaps": 3583,
+   "forecasts": 20,
+   "gaps": 3605,
    "gap_reasons": {
-    "no forecast in slot window": 3476,
+    "no forecast in slot window": 3498,
     "slot start missed by > 5 min": 107
    },
    "status_counts": {
-    "VERIFIED": 19
+    "VERIFIED": 19,
+    "PENDING": 1
    },
    "scored": 19,
    "first_forecast_utc": "2026-11-25T06:33:41.060Z",
-   "last_forecast_utc": "2027-01-01T03:19:34.523Z",
+   "last_forecast_utc": "2027-01-02T00:33:56.035Z",
    "model_versions": [
     "KX_BTC_without-v1"
    ],
@@ -2337,8 +2342,8 @@
    },
    "gross_direction_return": {
     "mean_bps": 2.9723056017022813,
-    "t_stat": 0.3980453632573772,
-    "p_gt_0": 0.3452983737547738
+    "t_stat": 0.39804536325737727,
+    "p_gt_0": 0.3452983737547737
    },
    "benchmarks_accuracy": {
     "random_direction(seeded)": {
@@ -2396,18 +2401,19 @@
   },
   "KXB1": {
    "experiment": "KX_BTC_with",
-   "forecasts": 19,
-   "gaps": 3583,
+   "forecasts": 20,
+   "gaps": 3605,
    "gap_reasons": {
-    "no forecast in slot window": 3476,
+    "no forecast in slot window": 3498,
     "slot start missed by > 5 min": 107
    },
    "status_counts": {
-    "VERIFIED": 19
+    "VERIFIED": 19,
+    "PENDING": 1
    },
    "scored": 19,
    "first_forecast_utc": "2026-11-25T06:33:41.060Z",
-   "last_forecast_utc": "2027-01-01T03:19:34.523Z",
+   "last_forecast_utc": "2027-01-02T00:33:56.035Z",
    "model_versions": [
     "KX_BTC_with-v1"
    ],
@@ -2479,8 +2485,8 @@
    },
    "gross_direction_return": {
     "mean_bps": 2.9723056017022813,
-    "t_stat": 0.3980453632573772,
-    "p_gt_0": 0.3452983737547738
+    "t_stat": 0.39804536325737727,
+    "p_gt_0": 0.3452983737547737
    },
    "benchmarks_accuracy": {
     "random_direction(seeded)": {
@@ -2538,18 +2544,19 @@
   },
   "KXE0": {
    "experiment": "KX_ETH_without",
-   "forecasts": 19,
-   "gaps": 3583,
+   "forecasts": 20,
+   "gaps": 3605,
    "gap_reasons": {
-    "no forecast in slot window": 3476,
+    "no forecast in slot window": 3498,
     "slot start missed by > 5 min": 107
    },
    "status_counts": {
-    "VERIFIED": 19
+    "VERIFIED": 19,
+    "PENDING": 1
    },
    "scored": 19,
    "first_forecast_utc": "2026-11-25T06:33:42.024Z",
-   "last_forecast_utc": "2027-01-01T03:19:35.089Z",
+   "last_forecast_utc": "2027-01-02T00:33:56.593Z",
    "model_versions": [
     "KX_ETH_without-v1"
    ],
@@ -2687,18 +2694,19 @@
   },
   "KXE1": {
    "experiment": "KX_ETH_with",
-   "forecasts": 19,
-   "gaps": 3583,
+   "forecasts": 20,
+   "gaps": 3605,
    "gap_reasons": {
-    "no forecast in slot window": 3476,
+    "no forecast in slot window": 3498,
     "slot start missed by > 5 min": 107
    },
    "status_counts": {
-    "VERIFIED": 19
+    "VERIFIED": 19,
+    "PENDING": 1
    },
    "scored": 19,
    "first_forecast_utc": "2026-11-25T06:33:42.024Z",
-   "last_forecast_utc": "2027-01-01T03:19:35.089Z",
+   "last_forecast_utc": "2027-01-02T00:33:56.593Z",
    "model_versions": [
     "KX_ETH_with-v1"
    ],
